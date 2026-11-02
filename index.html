@@ -1,346 +1,560 @@
 <!DOCTYPE html>
-<html lang="zh-cn">
-
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="robots" content="noarchive" />
-    <link rel="shortcut icon" href="https://exp-blog.com/favicon.png" />
-    <meta name="author" content="EXP: www.exp-blog.com" />
-    <link rel="stylesheet" type="text/css" href="base/css/style.css" />
-    <title>眈眈探求 | 站点功能组件</title>
-  </head>
-
-  <body class="html">
-
-    <div>
-      <br />
-      <h2><a href="https://exp-blog.com" target="_blank">眈眈探求</a> | 站点辅助功能组件一览</h2>
-      <br />
-
-      <div>
-        <table id="tool" class="dataintable">
-          <tbody>
-            <tr>
-              <th width="30%">爬虫类</th>
-              <th width="70%">&nbsp;</th>
-            </tr>
-            <tr>
-              <td>威胁情报播报（<a href="https://exp-tools.github.io/threat-broadcast/" target="_blank">Threat-Broadcast</a>）
-              </td>
-              <td>从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅</td>
-            </tr>
-            <tr>
-              <td>Steam 特惠折扣榜单（<a href="https://exp-tools.github.io/steam-discount/"
-                  target="_blank">steam-discount</a>）</td>
-              <td>从 Steam 商城爬取游戏的【打折（史低）】、【零元购】、【测评】、【热度】情况的榜单整理并展示，半小时刷新一次</td>
-            </tr>
-          </tbody>
-        </table>
-
-
-        <table id="tool" class="dataintable">
-          <tbody>
-            <tr>
-              <th width="30%">工具类</th>
-              <th width="70%">&nbsp;</th>
-            </tr>
-            <tr>
-              <td>Ubuntu 一键装机脚本（<a href="https://github.com/lyy289065406/onekey-ubuntu" target="_blank">onekey-ubuntu</a>）
-              </td>
-              <td>提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohmyzsh 等</td>
-            </tr>
-            <tr>
-              <td>JSON可视化编辑器（<a href="tool/json-viewer/index.html" target="_blank">Online JSON Viewer</a>）</td>
-              <td>在线格式化、压缩、转义 JSON脚本</td>
-            </tr>
-            <tr>
-              <td>JSON格式化（<a href="tool/json-format/index.html" target="_blank">JSON Format</a>）</td>
-              <td>在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本</td>
-            </tr>
-            <tr>
-              <td>JavaScript格式化（<a href="tool/js-format/index.html" target="_blank">JS Format</a>）</td>
-              <td>在线格式化、美化、压缩/加密、解压/解密 Javascript脚本</td>
-            </tr>
-            <tr>
-              <td>CSS格式化（<a href="tool/css-format/index.html" target="_blank">CSS Format</a>）</td>
-              <td>在线格式化、美化、压缩CSS脚本</td>
-            </tr>
-            <tr>
-              <td>HTML格式化（<a href="tool/html-format/index.html" target="_blank">HTML Format</a>）</td>
-              <td>在线格式化、美化杂乱的HTML脚本，便于查看编辑</td>
-            </tr>
-            <tr>
-              <td>Word文本格式化（<a href="tool/word-format/index.html" target="_blank">Word Format</a>）</td>
-              <td>在线统计Word文本字数、排版成Word格式</td>
-            </tr>
-            <tr>
-              <td>cron表达式生成器（<a href="tool/cron-expression/index.html" target="_blank">Cron Expression</a>）</td>
-              <td>可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成</td>
-            </tr>
-            <tr>
-              <td>全角半角转换器（<a href="tool/full-half-width-converter/index.html" target="_blank">Full-Width to
-                  Half-Width</a>）</td>
-              <td>在线全角半角转换工具，很方便的将全角字符和半角字符相互切换</td>
-            </tr>
-            <tr>
-              <td>在线文本比较器（<a href="tool/text-cmp/index.html" target="_blank">Text Comparator</a>）</td>
-              <td>参考UE的文本比较器，可实时高亮标记两个文本之间的差异</td>
-            </tr>
-            <tr>
-              <td>线条字生成器（<a href="tool/line-text/index.html" target="_blank">Line Text</a>）</td>
-              <td>此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 <b>换行符\n</b> 对输入的内容进行一次换行操作。利用此工具在 <b>源代码注释</b> 或 <b>控制台打印</b>
-                里加上线条字，会显得很cool</td>
-            </tr>
-            <tr>
-              <td>在线正则表达式测试（<a href="tool/regex/index.html" target="_blank">Regex Tester</a>）</td>
-              <td>支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板</td>
-            </tr>
-            <tr>
-              <td>任意进制转换（<a href="tool/bodh/index.html" target="_blank">BODH</a>）</td>
-              <td>支持在2~36进制之间进行任意转换，支持浮点数</td>
-            </tr>
-            <tr>
-              <td>任意文本转HTML-UNICODE（<a href="tool/html-unicode/index.html" target="_blank">Html Unicode</a>）</td>
-              <td>有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE，浏览器在呈现时会显示为原本字符</td>
-            </tr>
-            <tr>
-              <td>炫丽JS动画简历（<a href="tool/amazing-resume/index.html" target="_blank">JS Amazing Resume</a>）</td>
-              <td>通过JavaScript绘制的创意动画简历</td>
-            </tr>
-            <tr>
-              <td>Markdown在线简历（<a href="tool/markdown-resume/index.html" target="_blank">Markdown Resume</a>）</td>
-              <td>由 <a href="http://cv.ftqq.com/" target="_blank">冷熊简历</a> 提供技术支持。支持使用Markdown在线编辑简历、在线转换成PDF，并提供简历模板参考。
-              </td>
-            </tr>
-            <tr>
-              <td>图灵机器人（<a href="tool/turing-robot/index.html" target="_blank">Turing Robot</a>）</td>
-              <td>
-                <font color="red">暂不兼容HTTPS页面</font><br />由 <a href="http://www.tuling123.com/" target="_blank">图灵机器人</a>
-                提供技术支持。机器人具备技能：聊天对话、中英互译、数字计算、百科全书、图片搜索等
-              </td>
-            </tr>
-            <tr>
-              <td>站点崩溃页（<a href="error.html" target="_blank">Error Page</a>）</td>
-              <td>模仿 Windows8/10 绘制的系统崩溃自检画面</td>
-            </tr>
-            <tr>
-              <td>元素导航页（<a href="tool/element-navigator/index.html" target="_blank">Element Navigator</a>）</td>
-              <td>利用元素周期表制作的炫酷导航页</td>
-            </tr>
-            <tr>
-              <td>内容展示墙（<a href="tool/show-wall/index.html" target="_blank">Show Wall</a>）</td>
-              <td>由 <a href="http://tools.yum6.cn" target="_blank"> YoungxjTools </a>
-                提供技术支持。使用方块盒子布局方式展示内容，可用于展示站点的扩展功能模块（如站长工具）</td>
-            </tr>
-            <tr>
-              <td>帮你百度一下（<a href="tool/baidu-help-you/index.html" target="_blank">"Help You" to Baidu</a>）</td>
-              <td>
-                <font color="red">暂不兼容本地和HTTPS页面</font><br />当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场
-              </td>
-            </tr>
-            <tr>
-              <td>ACM常用算法模板（<a href="tool/acm-template/index.html" target="_blank">ACM Algorithm Template</a>）</td>
-              <td>ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等</td>
-            </tr>
-            <tr>
-              <td>4合1设备界面-网页预览（<a href="tool/4in1-preview/index.html" target="_blank">4in1 Preview</a>）</td>
-              <td>
-                <font color="red">暂不兼容HTTPS页面</font><br />在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图
-              </td>
-            </tr>
-            <tr>
-              <td>简易计算器（<a href="tool/calculator/index.html" target="_blank">Simple Calculator</a>）</td>
-              <td>就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式</td>
-            </tr>
-            <tr>
-              <td>重量单位换算（<a href="tool/weight-scaler/index.html" target="_blank">Weight Scaler</a>）</td>
-              <td>可实现在线换算
-                吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ounce)、英钱(PennyWeight)、格令(Grain)、长吨(British
-                long ton)、短吨(US short ton)、英担(British long hundredweight)、美担(US short hundredweight)、英石(Stone)、打兰(Dram)
-              </td>
-            </tr>
-            <tr>
-              <td>长度单位换算（<a href="tool/length-scaler/index.html" target="_blank">Length Scaler</a>）</td>
-              <td>可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英尺(ft)、英寸(in)、毫米(mm)、微米(um)
-              </td>
-            </tr>
-            <tr>
-              <td>中国家庭称谓计算器（<a href="tool/relationship/index.html" target="_blank">Relationship</a>）</td>
-              <td>由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。<br />此工具只需简单地输入你和亲戚之间的关系，即可算出你与对方之间的相互称谓</td>
-            </tr>
-            <tr>
-              <td>JS拼音输入法（<a href="tool/pinyin-convertor/to-chinese.html" target="_blank">JS Pinyin Input</a>）</td>
-              <td>通过JS实现的页面拼音输入法，需要加载1M的词库文件</td>
-            </tr>
-            <tr>
-              <td>汉字转拼音（<a href="tool/pinyin-convertor/to-pinyin.html" target="_blank">Chinese to Pinyin</a>）</td>
-              <td>可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成（借助一些分词工具效果会更好），然后做成接口给前端调用
-              </td>
-            </tr>
-            <tr>
-              <td>汉字转拼音/语音（<a href="tool/ch-to-pinyin/index.html" target="_blank">Chinese to Pinyin - New</a>）</td>
-              <td>此版本为优化版，无需加载1M词库，同时由 <a href="https://tts.baidu.com/text2audio">百度语音</a> 提供朗读API支持</td>
-            </tr>
-            <tr>
-              <td>JSFUCK混淆编码生成器（<a href="tool/jsfuck/index.html" target="_blank">JSFuck</a>）</td>
-              <td>此工具可以把你的Javascript代码转化成只有6个字符 []()!+
-                的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可以作为一些简单的保密措施，但是一般会增加文件大小，不建议在大部分位置采用</td>
-            </tr>
-            <tr>
-              <td>时间戳转换器（<a href="tool/timestamp/index.html" target="_blank">Timestamp Converter</a>）</td>
-              <td>北京时间与时间戳之间的相互转换</td>
-            </tr>
-            <tr>
-              <td>摩斯电码转换器（<a href="tool/morse/index.html" target="_blank">Morse</a>）</td>
-              <td>支持中文字符的摩斯密码转换器，并提供电报机播报音支持</td>
-            </tr>
-            <tr>
-              <td>易语言代码解析器（<a href="tool/e-analyser/index.html" target="_blank">E Analyser</a>）</td>
-              <td>易语言代码在线解析、语法高亮</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <br />
-
-      <div>
-        <table id="docker" class="dataintable">
-          <tbody>
-            <tr>
-              <th width="30%">容器类</th>
-              <th width="70%">&nbsp;</th>
-            </tr>
-            <tr>
-              <td>hexo + matery（<a href="https://github.com/lyy289065406/hexo-matery-template" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 Hexo 博客 ：matery 主题</td>
-            </tr>
-            <tr>
-              <td>trojan（<a href="https://github.com/lyy289065406/trojan-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 trojan 服务端 ：自建 VPS 科学上网</td>
-            </tr>
-            <tr>
-              <td>ChatGPT（<a href="https://github.com/Visuals-AI/chatgpt-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 ChatGPT 服务端</td>
-            </tr>
-            <tr>
-              <td>bitwarden（<a href="https://github.com/lyy289065406/bitwarden-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署密码管理工具</td>
-            </tr>
-            <tr>
-              <td>vscode-web（<a href="https://github.com/lyy289065406/vscode-web-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 vscode-web ：使用浏览器远程开发</td>
-            </tr>
-            <tr>
-              <td>kali（<a href="https://github.com/lyy289065406/kali-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 kali 渗透测试环境</td>
-            </tr>
-            <tr>
-              <td>linux-os（<a href="https://github.com/lyy289065406/linux-os-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 linux 纯净系统集</td>
-            </tr>
-            <tr>
-              <td>jellyfin（<a href="https://github.com/lyy289065406/jellyfin-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支持内网穿透，支持电视投屏！）</td>
-            </tr>
-            <tr>
-              <td>calibre（<a href="https://github.com/lyy289065406/calibre-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 calibre 在线书库</td>
-            </tr>
-            <tr>
-              <td>mStream（<a href="https://github.com/lyy289065406/mstream-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 mStream 私人云音乐</td>
-            </tr>
-            <tr>
-              <td>seafile（<a href="https://github.com/lyy289065406/seafile-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 seafile 私人云盘</td>
-            </tr>
-            <tr>
-              <td>qBitTorrent（<a href="https://github.com/lyy289065406/qBitTorrent-docker" target="_blank">Github</a>）
-              </td>
-              <td>docker 一键部署 VPS-BT 离线下载</td>
-            </tr>
-            <tr>
-              <td>gitbook-server（<a href="https://github.com/lyy289065406/gitbook-server-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 GitBook 服务器</td>
-            </tr>
-            <tr>
-              <td>JIRA（<a href="https://github.com/lyy289065406/jira-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 JIRA 破解版</td>
-            </tr>
-            <tr>
-              <td>Gitlab（<a href="https://github.com/lyy289065406/gitlab-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 Gitlab 破解版</td>
-            </tr>
-            <tr>
-              <td>Nexus（<a href="https://github.com/lyy289065406/nexus-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 nexus 仓库</td>
-            </tr>
-            <tr>
-              <td>CMDB（<a href="https://github.com/lyy289065406/bk-cmdb-docker" target="_blank">Github</a>）</td>
-              <td>docker 一键部署 蓝鲸 CMDB</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <br />
-
-      <div>
-        <table id="game" class="dataintable">
-          <tbody>
-            <tr>
-              <th width="30%">娱乐类</th>
-              <th width="70%">&nbsp;</th>
-            </tr>
-            <tr>
-              <td>docker 一键部署 ARK 方舟-生存进化（<a href="https://github.com/lyy289065406/ark-server-docker"
-                  target="_blank">ark-server-docker</a>）</td>
-              <td>此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器</td>
-            </tr>
-            <tr>
-              <td>Github Pages 在线音乐播放器（<a href="https://github.com/EXP-Tools/github-pages-music-player" 
-                  target="_blank">Github Music Player</a>）</td>
-              <td>无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器</td>
-            </tr>
-            <tr>
-              <td>2048（<a href="game/2048/index.html" target="_blank">2048</a>）</td>
-              <td>通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！</td>
-            </tr>
-            <tr>
-              <td>猜数小游戏（<a href="game/guess-num/index.html" target="_blank">Guess Number</a>）</td>
-              <td>用最快的速度猜中1-100之间的一个数字</td>
-            </tr>
-            <tr>
-              <td>今天吃什么（<a href="game/eat-what/index.html" target="_blank">What to eat today ?</a>）</td>
-              <td>这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！</td>
-            </tr>
-            <tr>
-              <td>滑稽轰炸机（<a href="game/funny-bomb/index.html" target="_blank">Funny Bomb</a>）</td>
-              <td>泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~</td>
-            </tr>
-            <tr>
-              <td>飞崩的小鸟（<a href="game/flappy-bird/index.html" target="_blank">FlappyBird</a>）</td>
-              <td>通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分</td>
-            </tr>
-            <tr>
-              <td>经典扫雷（<a href="game/mine-sweep/index.html" target="_blank">Minesweeper</a>）</td>
-              <td>一代人的回忆~ Windows经典扫雷</td>
-            </tr>
-            <tr>
-              <td>白色禁区（<a href="game/dont-touch-white/index.html" target="_blank">Don't touch the white block !!!</a>）
-              </td>
-              <td>你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <br />
-
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="眈眈探求开发者工具箱：开发格式化、文本处理、转换计算、Docker 部署与实用项目，一处快速查找。">
+  <title>眈眈探求 · 开发者工具箱</title>
+  <link rel="icon" type="image/svg+xml" href="base/img/toolbox.svg?v=1">
+  <link rel="stylesheet" href="base/css/home.css">
+  <script>try{if(localStorage.getItem('site-package:theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+  <script src="base/js/home.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z M3 8v9l9 5 9-5V8 M12 13v9 M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 7h16m-5-5 5 5-5 5M20 17H4m5-5-5 5 5 5"/></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9m5 0h4v4m0-4-9 9"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3ZM20 2v4m-2-2h4"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14m0-10H4v16h16v-6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-toolbox" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V4h8v3M3 12h18m-12-1v3m6-3v3"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#catalog">跳到工具列表</a>
+  <aside class="sidebar" id="sidebar" aria-label="分类导航">
+    <a class="brand" href="./"><span class="brand-icon"><svg class="icon"><use href="#i-toolbox"/></svg></span><span>眈眈探求<small>DEVELOPER TOOLBOX</small></span></a>
+    <p class="nav-label">工作空间 <span>WORKSPACE</span></p>
+    <nav class="category-nav" aria-label="工具分类">
+      <button type="button" class="category-button is-active" data-category="all" aria-current="true"><svg class="icon"><use href="#i-grid"/></svg><span>全部工具</span><small>62</small></button>
+      <button type="button" class="category-button" data-category="dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg><span>开发格式化</span><small>11</small></button><button type="button" class="category-button" data-category="text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg><span>文本处理</span><small>10</small></button><button type="button" class="category-button" data-category="convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg><span>转换计算</span><small>7</small></button><button type="button" class="category-button" data-category="deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg><span>部署方案</span><small>19</small></button><button type="button" class="category-button" data-category="intel"><svg class="icon " aria-hidden="true"><use href="#i-radar"></use></svg><span>数据情报</span><small>2</small></button><button type="button" class="category-button" data-category="creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg><span>创意娱乐</span><small>13</small></button>
+      <div class="nav-divider"></div>
+      <button type="button" class="category-button" data-category="favorites"><svg class="icon"><use href="#i-star"/></svg><span>我的收藏</span><small id="favorite-count">0</small></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="collection-note"><span class="note-icon">✦</span><strong>好工具，随手可得。</strong><p>把时间留给创造，<br>把琐碎交给工具。</p></div><a href="https://exp-blog.com" target="_blank" rel="noopener noreferrer">访问博客 <svg class="icon"><use href="#i-external"/></svg></a><a href="https://github.com/EXP-Tools/site-package" target="_blank" rel="noopener noreferrer">GitHub 源码 <svg class="icon"><use href="#i-external"/></svg></a></div>
+  </aside>
+  <button class="sidebar-overlay" type="button" id="sidebar-overlay" aria-label="关闭分类导航" hidden></button>
+  <main class="main-area">
+    <header class="topbar"><div class="breadcrumb"><button class="icon-button mobile-menu" id="menu-toggle" type="button" aria-label="打开分类导航" aria-controls="sidebar" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button><span>工具箱</span><span class="breadcrumb-separator">/</span><span id="breadcrumb-current">全部工具</span></div><div class="topbar-actions"><span class="open-source"><i></i> 开源 · 持续收集</span><button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="切换为深色模式"><svg class="icon moon"><use href="#i-moon"/></svg><svg class="icon sun"><use href="#i-sun"/></svg></button></div></header>
+    <div class="content">
+      <section class="intro" aria-labelledby="page-title"><p class="eyebrow"><span></span> 一个顺手的开发者工具箱</p><h1 id="page-title">让琐碎的事，<span>简单一点。</span></h1><p class="intro-description">从代码格式化到日常小工具，找到你此刻需要的那一个。</p>
+        <form class="search-form" role="search"><label for="tool-search" class="sr-only">搜索工具名称、用途或关键词</label><svg class="icon"><use href="#i-search"/></svg><input id="tool-search" type="search" placeholder="搜索工具名称、用途或关键词…" autocomplete="off"><kbd aria-hidden="true">/</kbd><span class="search-total">62 个资源</span></form>
+        <div class="search-hints"><span>试试搜索</span><button type="button" data-query="JSON">JSON</button><button type="button" data-query="时间戳">时间戳</button><button type="button" data-query="Docker">Docker</button><span class="search-hint-right">少找一步，多一点专注。</span></div>
+      </section>
+      <section class="quick-section" aria-labelledby="quick-title"><div class="section-heading"><h2 id="quick-title">常用直达</h2><span>开发日常，从这里开始</span></div><div class="quick-grid"><a href="tool/json-format/index.html" target="_blank" rel="noopener noreferrer" data-open="5"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg><span>JSON 格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></a><a href="tool/regex/index.html" target="_blank" rel="noopener noreferrer" data-open="14"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg><span>正则测试</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></a><a href="tool/timestamp/index.html" target="_blank" rel="noopener noreferrer" data-open="34"><svg class="icon " aria-hidden="true"><use href="#i-clock"></use></svg><span>时间戳转换</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></a><a href="tool/text-cmp/index.html" target="_blank" rel="noopener noreferrer" data-open="12"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg><span>文本比较</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></a><a href="tool/cron-expression/index.html" target="_blank" rel="noopener noreferrer" data-open="10"><svg class="icon " aria-hidden="true"><use href="#i-clock"></use></svg><span>Cron 表达式</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></a><a href="tool/bodh/index.html" target="_blank" rel="noopener noreferrer" data-open="15"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg><span>进制转换</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></section>
+      <section class="catalog-section" id="catalog" aria-labelledby="catalog-title"><div class="catalog-toolbar"><div class="catalog-title-wrap"><h2 id="catalog-title">全部工具</h2><span class="count-badge" id="result-count">62</span></div><div class="catalog-controls"><label class="sr-only" for="kind-filter">资源类型</label><select id="kind-filter"><option value="all">全部类型</option><option value="online">在线工具</option><option value="repo">项目仓库</option><option value="service">站点服务</option></select><label class="sr-only" for="sort-order">排列方式</label><select id="sort-order"><option value="default">默认排序</option><option value="name">名称排序</option></select></div></div>
+        <p class="catalog-description" id="category-description">好用的工具与项目，按需取用。</p>
+        <div class="tool-grid" id="tool-grid"><article class="tool-card" data-id="4" data-order="0" data-category="dev" data-kind="online" data-name="JSON可视化编辑器" data-search="JSON可视化编辑器 Online JSON Viewer 在线格式化、压缩、转义 JSON脚本 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="4" aria-label="收藏 JSON可视化编辑器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/json-viewer/index.html" target="_blank" rel="noopener noreferrer" data-open="4">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>JSON可视化编辑器</h3>
+    <p title="在线格式化、压缩、转义 JSON脚本">在线格式化、压缩、转义 JSON脚本</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="5" data-order="1" data-category="dev" data-kind="online" data-name="JSON格式化" data-search="JSON格式化 JSON Format 在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="5" aria-label="收藏 JSON格式化" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/json-format/index.html" target="_blank" rel="noopener noreferrer" data-open="5">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>JSON格式化</h3>
+    <p title="在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本">在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="6" data-order="2" data-category="dev" data-kind="online" data-name="JavaScript格式化" data-search="JavaScript格式化 JS Format 在线格式化、美化、压缩/加密、解压/解密 Javascript脚本 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="6" aria-label="收藏 JavaScript格式化" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/js-format/index.html" target="_blank" rel="noopener noreferrer" data-open="6">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>JavaScript格式化</h3>
+    <p title="在线格式化、美化、压缩/加密、解压/解密 Javascript脚本">在线格式化、美化、压缩/加密、解压/解密 Javascript脚本</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="7" data-order="3" data-category="dev" data-kind="online" data-name="CSS格式化" data-search="CSS格式化 CSS Format 在线格式化、美化、压缩CSS脚本 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="7" aria-label="收藏 CSS格式化" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/css-format/index.html" target="_blank" rel="noopener noreferrer" data-open="7">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>CSS格式化</h3>
+    <p title="在线格式化、美化、压缩CSS脚本">在线格式化、美化、压缩CSS脚本</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="8" data-order="4" data-category="dev" data-kind="online" data-name="HTML格式化" data-search="HTML格式化 HTML Format 在线格式化、美化杂乱的HTML脚本，便于查看编辑 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="8" aria-label="收藏 HTML格式化" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/html-format/index.html" target="_blank" rel="noopener noreferrer" data-open="8">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>HTML格式化</h3>
+    <p title="在线格式化、美化杂乱的HTML脚本，便于查看编辑">在线格式化、美化杂乱的HTML脚本，便于查看编辑</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="10" data-order="5" data-category="dev" data-kind="online" data-name="cron表达式生成器" data-search="cron表达式生成器 Cron Expression 可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="10" aria-label="收藏 cron表达式生成器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/cron-expression/index.html" target="_blank" rel="noopener noreferrer" data-open="10">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>cron表达式生成器</h3>
+    <p title="可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成">可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="14" data-order="6" data-category="dev" data-kind="online" data-name="在线正则表达式测试" data-search="在线正则表达式测试 Regex Tester 支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="14" aria-label="收藏 在线正则表达式测试" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/regex/index.html" target="_blank" rel="noopener noreferrer" data-open="14">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>在线正则表达式测试</h3>
+    <p title="支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板">支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="24" data-order="7" data-category="dev" data-kind="online" data-name="ACM常用算法模板" data-search="ACM常用算法模板 ACM Algorithm Template ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="24" aria-label="收藏 ACM常用算法模板" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/acm-template/index.html" target="_blank" rel="noopener noreferrer" data-open="24">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>ACM常用算法模板</h3>
+    <p title="ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等">ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="25" data-order="8" data-category="dev" data-kind="online" data-name="4合1设备界面-网页预览" data-search="4合1设备界面-网页预览 4in1 Preview 暂不兼容HTTPS页面 在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="25" aria-label="收藏 4合1设备界面-网页预览" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/4in1-preview/index.html" target="_blank" rel="noopener noreferrer" data-open="25">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>4合1设备界面-网页预览</h3>
+    <p title="暂不兼容HTTPS页面 在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图">暂不兼容HTTPS页面 在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"><span class="compatibility" title="原工具暂不兼容 HTTPS 页面">兼容性提示</span></div>
+</article>
+<article class="tool-card" data-id="33" data-order="9" data-category="dev" data-kind="online" data-name="JSFUCK混淆编码生成器" data-search="JSFUCK混淆编码生成器 JSFuck 此工具可以把你的Javascript代码转化成只有6个字符 []()!+ 的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可以作为一些简单的保密措施，但是一般会增加文件大小，不建议在大部分位置采用 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="33" aria-label="收藏 JSFUCK混淆编码生成器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/jsfuck/index.html" target="_blank" rel="noopener noreferrer" data-open="33">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>JSFUCK混淆编码生成器</h3>
+    <p title="此工具可以把你的Javascript代码转化成只有6个字符 []()!+ 的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可以作为一些简单的保密措施，但是一般会增加文件大小，不建议在大部分位置采用">此工具可以把你的Javascript代码转化成只有6个字符 []()!+ 的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可…</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="36" data-order="10" data-category="dev" data-kind="online" data-name="易语言代码解析器" data-search="易语言代码解析器 E Analyser 易语言代码在线解析、语法高亮 开发格式化">
+  <button class="favorite-button" type="button" data-favorite="36" aria-label="收藏 易语言代码解析器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/e-analyser/index.html" target="_blank" rel="noopener noreferrer" data-open="36">
+    <span class="tool-icon category-dev"><svg class="icon " aria-hidden="true"><use href="#i-code"></use></svg></span><h3>易语言代码解析器</h3>
+    <p title="易语言代码在线解析、语法高亮">易语言代码在线解析、语法高亮</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">开发格式化</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="9" data-order="11" data-category="text" data-kind="online" data-name="Word文本格式化" data-search="Word文本格式化 Word Format 在线统计Word文本字数、排版成Word格式 文本处理">
+  <button class="favorite-button" type="button" data-favorite="9" aria-label="收藏 Word文本格式化" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/word-format/index.html" target="_blank" rel="noopener noreferrer" data-open="9">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>Word文本格式化</h3>
+    <p title="在线统计Word文本字数、排版成Word格式">在线统计Word文本字数、排版成Word格式</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="11" data-order="12" data-category="text" data-kind="online" data-name="全角半角转换器" data-search="全角半角转换器 Full-Width to Half-Width 在线全角半角转换工具，很方便的将全角字符和半角字符相互切换 文本处理">
+  <button class="favorite-button" type="button" data-favorite="11" aria-label="收藏 全角半角转换器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/full-half-width-converter/index.html" target="_blank" rel="noopener noreferrer" data-open="11">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>全角半角转换器</h3>
+    <p title="在线全角半角转换工具，很方便的将全角字符和半角字符相互切换">在线全角半角转换工具，很方便的将全角字符和半角字符相互切换</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="12" data-order="13" data-category="text" data-kind="online" data-name="在线文本比较器" data-search="在线文本比较器 Text Comparator 参考UE的文本比较器，可实时高亮标记两个文本之间的差异 文本处理">
+  <button class="favorite-button" type="button" data-favorite="12" aria-label="收藏 在线文本比较器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/text-cmp/index.html" target="_blank" rel="noopener noreferrer" data-open="12">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>在线文本比较器</h3>
+    <p title="参考UE的文本比较器，可实时高亮标记两个文本之间的差异">参考UE的文本比较器，可实时高亮标记两个文本之间的差异</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="13" data-order="14" data-category="text" data-kind="online" data-name="线条字生成器" data-search="线条字生成器 Line Text 此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 换行符\n 对输入的内容进行一次换行操作。利用此工具在 源代码注释 或 控制台打印 里加上线条字，会显得很cool 文本处理">
+  <button class="favorite-button" type="button" data-favorite="13" aria-label="收藏 线条字生成器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/line-text/index.html" target="_blank" rel="noopener noreferrer" data-open="13">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>线条字生成器</h3>
+    <p title="此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 换行符\n 对输入的内容进行一次换行操作。利用此工具在 源代码注释 或 控制台打印 里加上线条字，会显得很cool">此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 换行符\n 对输入的内容进行一次换行操作。利用此工具在 源代码注释 或…</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="16" data-order="15" data-category="text" data-kind="online" data-name="任意文本转HTML-UNICODE" data-search="任意文本转HTML-UNICODE Html Unicode 有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE，浏览器在呈现时会显示为原本字符 文本处理">
+  <button class="favorite-button" type="button" data-favorite="16" aria-label="收藏 任意文本转HTML-UNICODE" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/html-unicode/index.html" target="_blank" rel="noopener noreferrer" data-open="16">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>任意文本转HTML-UNICODE</h3>
+    <p title="有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE，浏览器在呈现时会显示为原本字符">有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE…</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="17" data-order="16" data-category="text" data-kind="online" data-name="炫丽JS动画简历" data-search="炫丽JS动画简历 JS Amazing Resume 通过JavaScript绘制的创意动画简历 文本处理">
+  <button class="favorite-button" type="button" data-favorite="17" aria-label="收藏 炫丽JS动画简历" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/amazing-resume/index.html" target="_blank" rel="noopener noreferrer" data-open="17">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>炫丽JS动画简历</h3>
+    <p title="通过JavaScript绘制的创意动画简历">通过JavaScript绘制的创意动画简历</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="18" data-order="17" data-category="text" data-kind="online" data-name="Markdown在线简历" data-search="Markdown在线简历 Markdown Resume 由 冷熊简历 提供技术支持。支持使用Markdown在线编辑简历、在线转换成PDF，并提供简历模板参考。 文本处理">
+  <button class="favorite-button" type="button" data-favorite="18" aria-label="收藏 Markdown在线简历" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/markdown-resume/index.html" target="_blank" rel="noopener noreferrer" data-open="18">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>Markdown在线简历</h3>
+    <p title="由 冷熊简历 提供技术支持。支持使用Markdown在线编辑简历、在线转换成PDF，并提供简历模板参考。">由 冷熊简历 提供技术支持。支持使用Markdown在线编辑简历、在线转换成PDF，并提供简历模板参考。</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"><a class="reference" href="http://cv.ftqq.com/" target="_blank" rel="noopener noreferrer">冷熊简历 ↗</a></div>
+</article>
+<article class="tool-card" data-id="30" data-order="18" data-category="text" data-kind="online" data-name="JS拼音输入法" data-search="JS拼音输入法 JS Pinyin Input 通过JS实现的页面拼音输入法，需要加载1M的词库文件 文本处理">
+  <button class="favorite-button" type="button" data-favorite="30" aria-label="收藏 JS拼音输入法" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/pinyin-convertor/to-chinese.html" target="_blank" rel="noopener noreferrer" data-open="30">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>JS拼音输入法</h3>
+    <p title="通过JS实现的页面拼音输入法，需要加载1M的词库文件">通过JS实现的页面拼音输入法，需要加载1M的词库文件</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="31" data-order="19" data-category="text" data-kind="online" data-name="汉字转拼音" data-search="汉字转拼音 Chinese to Pinyin 可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成（借助一些分词工具效果会更好），然后做成接口给前端调用 文本处理">
+  <button class="favorite-button" type="button" data-favorite="31" aria-label="收藏 汉字转拼音" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/pinyin-convertor/to-pinyin.html" target="_blank" rel="noopener noreferrer" data-open="31">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>汉字转拼音</h3>
+    <p title="可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成（借助一些分词工具效果会更好），然后做成接口给前端调用">可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成…</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="32" data-order="20" data-category="text" data-kind="online" data-name="汉字转拼音/语音" data-search="汉字转拼音/语音 Chinese to Pinyin - New 此版本为优化版，无需加载1M词库，同时由 百度语音 提供朗读API支持 文本处理">
+  <button class="favorite-button" type="button" data-favorite="32" aria-label="收藏 汉字转拼音/语音" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/ch-to-pinyin/index.html" target="_blank" rel="noopener noreferrer" data-open="32">
+    <span class="tool-icon category-text"><svg class="icon " aria-hidden="true"><use href="#i-text"></use></svg></span><h3>汉字转拼音/语音</h3>
+    <p title="此版本为优化版，无需加载1M词库，同时由 百度语音 提供朗读API支持">此版本为优化版，无需加载1M词库，同时由 百度语音 提供朗读API支持</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">文本处理</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"><a class="reference" href="https://tts.baidu.com/text2audio" target="_blank" rel="noopener noreferrer">百度语音 ↗</a></div>
+</article>
+<article class="tool-card" data-id="15" data-order="21" data-category="convert" data-kind="online" data-name="任意进制转换" data-search="任意进制转换 BODH 支持在2~36进制之间进行任意转换，支持浮点数 转换计算">
+  <button class="favorite-button" type="button" data-favorite="15" aria-label="收藏 任意进制转换" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/bodh/index.html" target="_blank" rel="noopener noreferrer" data-open="15">
+    <span class="tool-icon category-convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg></span><h3>任意进制转换</h3>
+    <p title="支持在2~36进制之间进行任意转换，支持浮点数">支持在2~36进制之间进行任意转换，支持浮点数</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">转换计算</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="26" data-order="22" data-category="convert" data-kind="online" data-name="简易计算器" data-search="简易计算器 Simple Calculator 就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式 转换计算">
+  <button class="favorite-button" type="button" data-favorite="26" aria-label="收藏 简易计算器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/calculator/index.html" target="_blank" rel="noopener noreferrer" data-open="26">
+    <span class="tool-icon category-convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg></span><h3>简易计算器</h3>
+    <p title="就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式">就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">转换计算</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="27" data-order="23" data-category="convert" data-kind="online" data-name="重量单位换算" data-search="重量单位换算 Weight Scaler 可实现在线换算 吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ounce)、英钱(PennyWeight)、格令(Grain)、长吨(British long ton)、短吨(US short ton)、英担(British long hundredweight)、美担(US short hundredweight)、英石(Stone)、打兰(Dram) 转换计算">
+  <button class="favorite-button" type="button" data-favorite="27" aria-label="收藏 重量单位换算" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/weight-scaler/index.html" target="_blank" rel="noopener noreferrer" data-open="27">
+    <span class="tool-icon category-convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg></span><h3>重量单位换算</h3>
+    <p title="可实现在线换算 吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ounce)、英钱(PennyWeight)、格令(Grain)、长吨(British long ton)、短吨(US short ton)、英担(British long hundredweight)、美担(US short hundredweight)、英石(Stone)、打兰(Dram)">可实现在线换算 吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ou…</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">转换计算</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="28" data-order="24" data-category="convert" data-kind="online" data-name="长度单位换算" data-search="长度单位换算 Length Scaler 可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英尺(ft)、英寸(in)、毫米(mm)、微米(um) 转换计算">
+  <button class="favorite-button" type="button" data-favorite="28" aria-label="收藏 长度单位换算" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/length-scaler/index.html" target="_blank" rel="noopener noreferrer" data-open="28">
+    <span class="tool-icon category-convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg></span><h3>长度单位换算</h3>
+    <p title="可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英尺(ft)、英寸(in)、毫米(mm)、微米(um)">可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英…</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">转换计算</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="29" data-order="25" data-category="convert" data-kind="online" data-name="中国家庭称谓计算器" data-search="中国家庭称谓计算器 Relationship 由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。 此工具只需简单地输入你和亲戚之间的关系，即可算出你与对方之间的相互称谓 转换计算">
+  <button class="favorite-button" type="button" data-favorite="29" aria-label="收藏 中国家庭称谓计算器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/relationship/index.html" target="_blank" rel="noopener noreferrer" data-open="29">
+    <span class="tool-icon category-convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg></span><h3>中国家庭称谓计算器</h3>
+    <p title="由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。 此工具只需简单地输入你和亲戚之间的关系，即可算出你与对方之间的相互称谓">由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。 此工具只需简单地输入你和亲戚之间的关系…</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">转换计算</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="34" data-order="26" data-category="convert" data-kind="online" data-name="时间戳转换器" data-search="时间戳转换器 Timestamp Converter 北京时间与时间戳之间的相互转换 转换计算">
+  <button class="favorite-button" type="button" data-favorite="34" aria-label="收藏 时间戳转换器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/timestamp/index.html" target="_blank" rel="noopener noreferrer" data-open="34">
+    <span class="tool-icon category-convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg></span><h3>时间戳转换器</h3>
+    <p title="北京时间与时间戳之间的相互转换">北京时间与时间戳之间的相互转换</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">转换计算</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="35" data-order="27" data-category="convert" data-kind="online" data-name="摩斯电码转换器" data-search="摩斯电码转换器 Morse 支持中文字符的摩斯密码转换器，并提供电报机播报音支持 转换计算">
+  <button class="favorite-button" type="button" data-favorite="35" aria-label="收藏 摩斯电码转换器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/morse/index.html" target="_blank" rel="noopener noreferrer" data-open="35">
+    <span class="tool-icon category-convert"><svg class="icon " aria-hidden="true"><use href="#i-swap"></use></svg></span><h3>摩斯电码转换器</h3>
+    <p title="支持中文字符的摩斯密码转换器，并提供电报机播报音支持">支持中文字符的摩斯密码转换器，并提供电报机播报音支持</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">转换计算</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="3" data-order="28" data-category="deploy" data-kind="repo" data-name="Ubuntu 一键装机脚本" data-search="Ubuntu 一键装机脚本 onekey-ubuntu 提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohmyzsh 等 部署方案">
+  <button class="favorite-button" type="button" data-favorite="3" aria-label="收藏 Ubuntu 一键装机脚本" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/onekey-ubuntu" target="_blank" rel="noopener noreferrer" data-open="3">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>Ubuntu 一键装机脚本</h3>
+    <p title="提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohmyzsh 等">提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohm…</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="37" data-order="29" data-category="deploy" data-kind="repo" data-name="hexo + matery" data-search="hexo + matery Github docker 一键部署 Hexo 博客 ：matery 主题 部署方案">
+  <button class="favorite-button" type="button" data-favorite="37" aria-label="收藏 hexo + matery" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/hexo-matery-template" target="_blank" rel="noopener noreferrer" data-open="37">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>hexo + matery</h3>
+    <p title="docker 一键部署 Hexo 博客 ：matery 主题">docker 一键部署 Hexo 博客 ：matery 主题</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="38" data-order="30" data-category="deploy" data-kind="repo" data-name="trojan" data-search="trojan Github docker 一键部署 trojan 服务端 ：自建 VPS 科学上网 部署方案">
+  <button class="favorite-button" type="button" data-favorite="38" aria-label="收藏 trojan" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/trojan-docker" target="_blank" rel="noopener noreferrer" data-open="38">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>trojan</h3>
+    <p title="docker 一键部署 trojan 服务端 ：自建 VPS 科学上网">docker 一键部署 trojan 服务端 ：自建 VPS 科学上网</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="39" data-order="31" data-category="deploy" data-kind="repo" data-name="ChatGPT" data-search="ChatGPT Github docker 一键部署 ChatGPT 服务端 部署方案">
+  <button class="favorite-button" type="button" data-favorite="39" aria-label="收藏 ChatGPT" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/Visuals-AI/chatgpt-docker" target="_blank" rel="noopener noreferrer" data-open="39">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>ChatGPT</h3>
+    <p title="docker 一键部署 ChatGPT 服务端">docker 一键部署 ChatGPT 服务端</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="40" data-order="32" data-category="deploy" data-kind="repo" data-name="bitwarden" data-search="bitwarden Github docker 一键部署密码管理工具 部署方案">
+  <button class="favorite-button" type="button" data-favorite="40" aria-label="收藏 bitwarden" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/bitwarden-docker" target="_blank" rel="noopener noreferrer" data-open="40">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>bitwarden</h3>
+    <p title="docker 一键部署密码管理工具">docker 一键部署密码管理工具</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="41" data-order="33" data-category="deploy" data-kind="repo" data-name="vscode-web" data-search="vscode-web Github docker 一键部署 vscode-web ：使用浏览器远程开发 部署方案">
+  <button class="favorite-button" type="button" data-favorite="41" aria-label="收藏 vscode-web" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/vscode-web-docker" target="_blank" rel="noopener noreferrer" data-open="41">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>vscode-web</h3>
+    <p title="docker 一键部署 vscode-web ：使用浏览器远程开发">docker 一键部署 vscode-web ：使用浏览器远程开发</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="42" data-order="34" data-category="deploy" data-kind="repo" data-name="kali" data-search="kali Github docker 一键部署 kali 渗透测试环境 部署方案">
+  <button class="favorite-button" type="button" data-favorite="42" aria-label="收藏 kali" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/kali-docker" target="_blank" rel="noopener noreferrer" data-open="42">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>kali</h3>
+    <p title="docker 一键部署 kali 渗透测试环境">docker 一键部署 kali 渗透测试环境</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="43" data-order="35" data-category="deploy" data-kind="repo" data-name="linux-os" data-search="linux-os Github docker 一键部署 linux 纯净系统集 部署方案">
+  <button class="favorite-button" type="button" data-favorite="43" aria-label="收藏 linux-os" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/linux-os-docker" target="_blank" rel="noopener noreferrer" data-open="43">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>linux-os</h3>
+    <p title="docker 一键部署 linux 纯净系统集">docker 一键部署 linux 纯净系统集</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="44" data-order="36" data-category="deploy" data-kind="repo" data-name="jellyfin" data-search="jellyfin Github docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支持内网穿透，支持电视投屏！） 部署方案">
+  <button class="favorite-button" type="button" data-favorite="44" aria-label="收藏 jellyfin" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/jellyfin-docker" target="_blank" rel="noopener noreferrer" data-open="44">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>jellyfin</h3>
+    <p title="docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支持内网穿透，支持电视投屏！）">docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支…</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="45" data-order="37" data-category="deploy" data-kind="repo" data-name="calibre" data-search="calibre Github docker 一键部署 calibre 在线书库 部署方案">
+  <button class="favorite-button" type="button" data-favorite="45" aria-label="收藏 calibre" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/calibre-docker" target="_blank" rel="noopener noreferrer" data-open="45">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>calibre</h3>
+    <p title="docker 一键部署 calibre 在线书库">docker 一键部署 calibre 在线书库</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="46" data-order="38" data-category="deploy" data-kind="repo" data-name="mStream" data-search="mStream Github docker 一键部署 mStream 私人云音乐 部署方案">
+  <button class="favorite-button" type="button" data-favorite="46" aria-label="收藏 mStream" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/mstream-docker" target="_blank" rel="noopener noreferrer" data-open="46">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>mStream</h3>
+    <p title="docker 一键部署 mStream 私人云音乐">docker 一键部署 mStream 私人云音乐</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="47" data-order="39" data-category="deploy" data-kind="repo" data-name="seafile" data-search="seafile Github docker 一键部署 seafile 私人云盘 部署方案">
+  <button class="favorite-button" type="button" data-favorite="47" aria-label="收藏 seafile" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/seafile-docker" target="_blank" rel="noopener noreferrer" data-open="47">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>seafile</h3>
+    <p title="docker 一键部署 seafile 私人云盘">docker 一键部署 seafile 私人云盘</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="48" data-order="40" data-category="deploy" data-kind="repo" data-name="qBitTorrent" data-search="qBitTorrent Github docker 一键部署 VPS-BT 离线下载 部署方案">
+  <button class="favorite-button" type="button" data-favorite="48" aria-label="收藏 qBitTorrent" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/qBitTorrent-docker" target="_blank" rel="noopener noreferrer" data-open="48">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>qBitTorrent</h3>
+    <p title="docker 一键部署 VPS-BT 离线下载">docker 一键部署 VPS-BT 离线下载</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="49" data-order="41" data-category="deploy" data-kind="repo" data-name="gitbook-server" data-search="gitbook-server Github docker 一键部署 GitBook 服务器 部署方案">
+  <button class="favorite-button" type="button" data-favorite="49" aria-label="收藏 gitbook-server" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/gitbook-server-docker" target="_blank" rel="noopener noreferrer" data-open="49">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>gitbook-server</h3>
+    <p title="docker 一键部署 GitBook 服务器">docker 一键部署 GitBook 服务器</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="50" data-order="42" data-category="deploy" data-kind="repo" data-name="JIRA" data-search="JIRA Github JIRA 项目的 Docker 部署方案。 部署方案">
+  <button class="favorite-button" type="button" data-favorite="50" aria-label="收藏 JIRA" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/jira-docker" target="_blank" rel="noopener noreferrer" data-open="50">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>JIRA</h3>
+    <p title="JIRA 项目的 Docker 部署方案。">JIRA 项目的 Docker 部署方案。</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="51" data-order="43" data-category="deploy" data-kind="repo" data-name="Gitlab" data-search="Gitlab Github GitLab 项目的 Docker 部署方案。 部署方案">
+  <button class="favorite-button" type="button" data-favorite="51" aria-label="收藏 Gitlab" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/gitlab-docker" target="_blank" rel="noopener noreferrer" data-open="51">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>Gitlab</h3>
+    <p title="GitLab 项目的 Docker 部署方案。">GitLab 项目的 Docker 部署方案。</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="52" data-order="44" data-category="deploy" data-kind="repo" data-name="Nexus" data-search="Nexus Github docker 一键部署 nexus 仓库 部署方案">
+  <button class="favorite-button" type="button" data-favorite="52" aria-label="收藏 Nexus" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/nexus-docker" target="_blank" rel="noopener noreferrer" data-open="52">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>Nexus</h3>
+    <p title="docker 一键部署 nexus 仓库">docker 一键部署 nexus 仓库</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="53" data-order="45" data-category="deploy" data-kind="repo" data-name="CMDB" data-search="CMDB Github docker 一键部署 蓝鲸 CMDB 部署方案">
+  <button class="favorite-button" type="button" data-favorite="53" aria-label="收藏 CMDB" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/bk-cmdb-docker" target="_blank" rel="noopener noreferrer" data-open="53">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>CMDB</h3>
+    <p title="docker 一键部署 蓝鲸 CMDB">docker 一键部署 蓝鲸 CMDB</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="54" data-order="46" data-category="deploy" data-kind="repo" data-name="docker 一键部署 ARK 方舟-生存进化" data-search="docker 一键部署 ARK 方舟-生存进化 ark-server-docker 此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器 部署方案">
+  <button class="favorite-button" type="button" data-favorite="54" aria-label="收藏 docker 一键部署 ARK 方舟-生存进化" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/lyy289065406/ark-server-docker" target="_blank" rel="noopener noreferrer" data-open="54">
+    <span class="tool-icon category-deploy"><svg class="icon " aria-hidden="true"><use href="#i-box"></use></svg></span><h3>docker 一键部署 ARK 方舟-生存进化</h3>
+    <p title="此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器">此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">部署方案</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="1" data-order="47" data-category="intel" data-kind="service" data-name="威胁情报播报" data-search="威胁情报播报 Threat-Broadcast 从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅 数据情报">
+  <button class="favorite-button" type="button" data-favorite="1" aria-label="收藏 威胁情报播报" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://exp-tools.github.io/threat-broadcast/" target="_blank" rel="noopener noreferrer" data-open="1">
+    <span class="tool-icon category-intel"><svg class="icon " aria-hidden="true"><use href="#i-radar"></use></svg></span><h3>威胁情报播报</h3>
+    <p title="从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅">从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅</p>
+    <span class="card-bottom"><span class="kind-label">站点服务</span><span class="category-label">数据情报</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="2" data-order="48" data-category="intel" data-kind="service" data-name="Steam 特惠折扣榜单" data-search="Steam 特惠折扣榜单 steam-discount 查看 Steam 特惠、已记录史低、免费领取、玩家测评与在线热度。 数据情报">
+  <button class="favorite-button" type="button" data-favorite="2" aria-label="收藏 Steam 特惠折扣榜单" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://exp-tools.github.io/steam-discount/" target="_blank" rel="noopener noreferrer" data-open="2">
+    <span class="tool-icon category-intel"><svg class="icon " aria-hidden="true"><use href="#i-radar"></use></svg></span><h3>Steam 特惠折扣榜单</h3>
+    <p title="查看 Steam 特惠、已记录史低、免费领取、玩家测评与在线热度。">查看 Steam 特惠、已记录史低、免费领取、玩家测评与在线热度。</p>
+    <span class="card-bottom"><span class="kind-label">站点服务</span><span class="category-label">数据情报</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="19" data-order="49" data-category="creative" data-kind="online" data-name="图灵机器人" data-search="图灵机器人 Turing Robot 暂不兼容HTTPS页面 由 图灵机器人 提供技术支持。机器人具备技能：聊天对话、中英互译、数字计算、百科全书、图片搜索等 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="19" aria-label="收藏 图灵机器人" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/turing-robot/index.html" target="_blank" rel="noopener noreferrer" data-open="19">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>图灵机器人</h3>
+    <p title="暂不兼容HTTPS页面 由 图灵机器人 提供技术支持。机器人具备技能：聊天对话、中英互译、数字计算、百科全书、图片搜索等">暂不兼容HTTPS页面 由 图灵机器人 提供技术支持。机器人具备技能：聊天对话、中英互译、数字计算、百科全书、图片搜索等</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"><span class="compatibility" title="原工具暂不兼容 HTTPS 页面">兼容性提示</span><a class="reference" href="http://www.tuling123.com/" target="_blank" rel="noopener noreferrer">图灵机器人 ↗</a></div>
+</article>
+<article class="tool-card" data-id="20" data-order="50" data-category="creative" data-kind="online" data-name="站点崩溃页" data-search="站点崩溃页 Error Page 模仿 Windows8/10 绘制的系统崩溃自检画面 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="20" aria-label="收藏 站点崩溃页" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="error.html" target="_blank" rel="noopener noreferrer" data-open="20">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>站点崩溃页</h3>
+    <p title="模仿 Windows8/10 绘制的系统崩溃自检画面">模仿 Windows8/10 绘制的系统崩溃自检画面</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="21" data-order="51" data-category="creative" data-kind="online" data-name="元素导航页" data-search="元素导航页 Element Navigator 利用元素周期表制作的炫酷导航页 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="21" aria-label="收藏 元素导航页" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/element-navigator/index.html" target="_blank" rel="noopener noreferrer" data-open="21">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>元素导航页</h3>
+    <p title="利用元素周期表制作的炫酷导航页">利用元素周期表制作的炫酷导航页</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="22" data-order="52" data-category="creative" data-kind="online" data-name="内容展示墙" data-search="内容展示墙 Show Wall 由 YoungxjTools 提供技术支持。使用方块盒子布局方式展示内容，可用于展示站点的扩展功能模块（如站长工具） 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="22" aria-label="收藏 内容展示墙" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/show-wall/index.html" target="_blank" rel="noopener noreferrer" data-open="22">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>内容展示墙</h3>
+    <p title="由 YoungxjTools 提供技术支持。使用方块盒子布局方式展示内容，可用于展示站点的扩展功能模块（如站长工具）">由 YoungxjTools 提供技术支持。使用方块盒子布局方式展示内容，可用于展示站点的扩展功能模块（如站长工具）</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"><a class="reference" href="http://tools.yum6.cn" target="_blank" rel="noopener noreferrer">YoungxjTools ↗</a></div>
+</article>
+<article class="tool-card" data-id="23" data-order="53" data-category="creative" data-kind="online" data-name="帮你百度一下" data-search="帮你百度一下 &quot;Help You&quot; to Baidu 暂不兼容本地和HTTPS页面 当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="23" aria-label="收藏 帮你百度一下" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="tool/baidu-help-you/index.html" target="_blank" rel="noopener noreferrer" data-open="23">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>帮你百度一下</h3>
+    <p title="暂不兼容本地和HTTPS页面 当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场">暂不兼容本地和HTTPS页面 当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"><span class="compatibility" title="原工具暂不兼容 HTTPS 页面">兼容性提示</span></div>
+</article>
+<article class="tool-card" data-id="55" data-order="54" data-category="creative" data-kind="repo" data-name="Github Pages 在线音乐播放器" data-search="Github Pages 在线音乐播放器 Github Music Player 无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="55" aria-label="收藏 Github Pages 在线音乐播放器" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="https://github.com/EXP-Tools/github-pages-music-player" target="_blank" rel="noopener noreferrer" data-open="55">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>Github Pages 在线音乐播放器</h3>
+    <p title="无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器">无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器</p>
+    <span class="card-bottom"><span class="kind-label">项目仓库</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="56" data-order="55" data-category="creative" data-kind="online" data-name="2048" data-search="2048 2048 通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！ 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="56" aria-label="收藏 2048" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="game/2048/index.html" target="_blank" rel="noopener noreferrer" data-open="56">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>2048</h3>
+    <p title="通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！">通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="57" data-order="56" data-category="creative" data-kind="online" data-name="猜数小游戏" data-search="猜数小游戏 Guess Number 用最快的速度猜中1-100之间的一个数字 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="57" aria-label="收藏 猜数小游戏" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="game/guess-num/index.html" target="_blank" rel="noopener noreferrer" data-open="57">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>猜数小游戏</h3>
+    <p title="用最快的速度猜中1-100之间的一个数字">用最快的速度猜中1-100之间的一个数字</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="58" data-order="57" data-category="creative" data-kind="online" data-name="今天吃什么" data-search="今天吃什么 What to eat today ? 这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！ 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="58" aria-label="收藏 今天吃什么" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="game/eat-what/index.html" target="_blank" rel="noopener noreferrer" data-open="58">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>今天吃什么</h3>
+    <p title="这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！">这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="59" data-order="58" data-category="creative" data-kind="online" data-name="滑稽轰炸机" data-search="滑稽轰炸机 Funny Bomb 泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~ 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="59" aria-label="收藏 滑稽轰炸机" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="game/funny-bomb/index.html" target="_blank" rel="noopener noreferrer" data-open="59">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>滑稽轰炸机</h3>
+    <p title="泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~">泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="60" data-order="59" data-category="creative" data-kind="online" data-name="飞崩的小鸟" data-search="飞崩的小鸟 FlappyBird 通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="60" aria-label="收藏 飞崩的小鸟" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="game/flappy-bird/index.html" target="_blank" rel="noopener noreferrer" data-open="60">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>飞崩的小鸟</h3>
+    <p title="通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分">通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="61" data-order="60" data-category="creative" data-kind="online" data-name="经典扫雷" data-search="经典扫雷 Minesweeper 一代人的回忆~ Windows经典扫雷 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="61" aria-label="收藏 经典扫雷" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="game/mine-sweep/index.html" target="_blank" rel="noopener noreferrer" data-open="61">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>经典扫雷</h3>
+    <p title="一代人的回忆~ Windows经典扫雷">一代人的回忆~ Windows经典扫雷</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article>
+<article class="tool-card" data-id="62" data-order="61" data-category="creative" data-kind="online" data-name="白色禁区" data-search="白色禁区 Don&#x27;t touch the white block !!! 你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧 创意娱乐">
+  <button class="favorite-button" type="button" data-favorite="62" aria-label="收藏 白色禁区" aria-pressed="false"><svg class="icon " aria-hidden="true"><use href="#i-star"></use></svg></button>
+  <a class="card-link" href="game/dont-touch-white/index.html" target="_blank" rel="noopener noreferrer" data-open="62">
+    <span class="tool-icon category-creative"><svg class="icon " aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h3>白色禁区</h3>
+    <p title="你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧">你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧</p>
+    <span class="card-bottom"><span class="kind-label">在线工具</span><span class="category-label">创意娱乐</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+  </a><div class="card-notes"></div>
+</article></div>
+        <div class="empty-state" id="empty-state" hidden><svg class="icon"><use href="#i-search"/></svg><h3>没有找到匹配的工具</h3><p>试试其他关键词，或切换资源类型。</p><button id="reset-filters" type="button">查看全部工具</button></div>
+        <div class="result-status" id="result-status" role="status" aria-live="polite">共 62 个资源</div>
+      </section>
+      <footer class="footer"><span>眈眈探求 <i>·</i> 为开发与日常效率而收集</span><span>收藏保存在当前浏览器 <i>·</i> <a href="base/img/sponsor.jpg" target="_blank" rel="noopener noreferrer">支持项目</a><i>·</i><a href="https://github.com/EXP-Tools/site-package" target="_blank" rel="noopener noreferrer">在 GitHub 上完善它 ↗</a></span></footer>
     </div>
-
-    <img src="./base/img/sponsor.jpg" width="512 px">
-  </body>
-
+  </main>
+  <noscript><div class="noscript-note">全部工具入口仍可使用；搜索、分类、收藏及主题切换需要启用 JavaScript。</div></noscript>
+</body>
 </html>

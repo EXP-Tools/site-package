@@ -1,0 +1,649 @@
+[
+  {
+    "id": "1",
+    "name": "威胁情报播报",
+    "alias": "Threat-Broadcast",
+    "category": "intel",
+    "url": "https://exp-tools.github.io/threat-broadcast/",
+    "description": "从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅",
+    "details": "从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅",
+    "kind": "service"
+  },
+  {
+    "id": "2",
+    "name": "Steam 特惠折扣榜单",
+    "alias": "steam-discount",
+    "category": "intel",
+    "url": "https://exp-tools.github.io/steam-discount/",
+    "description": "查看 Steam 特惠、已记录史低、免费领取、玩家测评与在线热度。",
+    "details": "查看 Steam 特惠、已记录史低、免费领取、玩家测评与在线热度。",
+    "kind": "service"
+  },
+  {
+    "id": "3",
+    "name": "Ubuntu 一键装机脚本",
+    "alias": "onekey-ubuntu",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/onekey-ubuntu",
+    "description": "提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohm…",
+    "details": "提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohmyzsh 等",
+    "kind": "repo"
+  },
+  {
+    "id": "4",
+    "name": "JSON可视化编辑器",
+    "alias": "Online JSON Viewer",
+    "category": "dev",
+    "url": "tool/json-viewer/index.html",
+    "description": "在线格式化、压缩、转义 JSON脚本",
+    "details": "在线格式化、压缩、转义 JSON脚本",
+    "kind": "online"
+  },
+  {
+    "id": "5",
+    "name": "JSON格式化",
+    "alias": "JSON Format",
+    "category": "dev",
+    "url": "tool/json-format/index.html",
+    "description": "在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本",
+    "details": "在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本",
+    "kind": "online"
+  },
+  {
+    "id": "6",
+    "name": "JavaScript格式化",
+    "alias": "JS Format",
+    "category": "dev",
+    "url": "tool/js-format/index.html",
+    "description": "在线格式化、美化、压缩/加密、解压/解密 Javascript脚本",
+    "details": "在线格式化、美化、压缩/加密、解压/解密 Javascript脚本",
+    "kind": "online"
+  },
+  {
+    "id": "7",
+    "name": "CSS格式化",
+    "alias": "CSS Format",
+    "category": "dev",
+    "url": "tool/css-format/index.html",
+    "description": "在线格式化、美化、压缩CSS脚本",
+    "details": "在线格式化、美化、压缩CSS脚本",
+    "kind": "online"
+  },
+  {
+    "id": "8",
+    "name": "HTML格式化",
+    "alias": "HTML Format",
+    "category": "dev",
+    "url": "tool/html-format/index.html",
+    "description": "在线格式化、美化杂乱的HTML脚本，便于查看编辑",
+    "details": "在线格式化、美化杂乱的HTML脚本，便于查看编辑",
+    "kind": "online"
+  },
+  {
+    "id": "9",
+    "name": "Word文本格式化",
+    "alias": "Word Format",
+    "category": "text",
+    "url": "tool/word-format/index.html",
+    "description": "在线统计Word文本字数、排版成Word格式",
+    "details": "在线统计Word文本字数、排版成Word格式",
+    "kind": "online"
+  },
+  {
+    "id": "10",
+    "name": "cron表达式生成器",
+    "alias": "Cron Expression",
+    "category": "dev",
+    "url": "tool/cron-expression/index.html",
+    "description": "可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成",
+    "details": "可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成",
+    "kind": "online"
+  },
+  {
+    "id": "11",
+    "name": "全角半角转换器",
+    "alias": "Full-Width to Half-Width",
+    "category": "text",
+    "url": "tool/full-half-width-converter/index.html",
+    "description": "在线全角半角转换工具，很方便的将全角字符和半角字符相互切换",
+    "details": "在线全角半角转换工具，很方便的将全角字符和半角字符相互切换",
+    "kind": "online"
+  },
+  {
+    "id": "12",
+    "name": "在线文本比较器",
+    "alias": "Text Comparator",
+    "category": "text",
+    "url": "tool/text-cmp/index.html",
+    "description": "参考UE的文本比较器，可实时高亮标记两个文本之间的差异",
+    "details": "参考UE的文本比较器，可实时高亮标记两个文本之间的差异",
+    "kind": "online"
+  },
+  {
+    "id": "13",
+    "name": "线条字生成器",
+    "alias": "Line Text",
+    "category": "text",
+    "url": "tool/line-text/index.html",
+    "description": "此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 换行符\\n 对输入的内容进行一次换行操作。利用此工具在 源代码注释 或…",
+    "details": "此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 换行符\\n 对输入的内容进行一次换行操作。利用此工具在 源代码注释 或 控制台打印 里加上线条字，会显得很cool",
+    "kind": "online"
+  },
+  {
+    "id": "14",
+    "name": "在线正则表达式测试",
+    "alias": "Regex Tester",
+    "category": "dev",
+    "url": "tool/regex/index.html",
+    "description": "支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板",
+    "details": "支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板",
+    "kind": "online"
+  },
+  {
+    "id": "15",
+    "name": "任意进制转换",
+    "alias": "BODH",
+    "category": "convert",
+    "url": "tool/bodh/index.html",
+    "description": "支持在2~36进制之间进行任意转换，支持浮点数",
+    "details": "支持在2~36进制之间进行任意转换，支持浮点数",
+    "kind": "online"
+  },
+  {
+    "id": "16",
+    "name": "任意文本转HTML-UNICODE",
+    "alias": "Html Unicode",
+    "category": "text",
+    "url": "tool/html-unicode/index.html",
+    "description": "有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE…",
+    "details": "有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE，浏览器在呈现时会显示为原本字符",
+    "kind": "online"
+  },
+  {
+    "id": "17",
+    "name": "炫丽JS动画简历",
+    "alias": "JS Amazing Resume",
+    "category": "text",
+    "url": "tool/amazing-resume/index.html",
+    "description": "通过JavaScript绘制的创意动画简历",
+    "details": "通过JavaScript绘制的创意动画简历",
+    "kind": "online"
+  },
+  {
+    "id": "18",
+    "name": "Markdown在线简历",
+    "alias": "Markdown Resume",
+    "category": "text",
+    "url": "tool/markdown-resume/index.html",
+    "description": "由 冷熊简历 提供技术支持。支持使用Markdown在线编辑简历、在线转换成PDF，并提供简历模板参考。",
+    "details": "由 冷熊简历 提供技术支持。支持使用Markdown在线编辑简历、在线转换成PDF，并提供简历模板参考。",
+    "kind": "online",
+    "references": [
+      {
+        "name": "冷熊简历",
+        "url": "http://cv.ftqq.com/"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "name": "图灵机器人",
+    "alias": "Turing Robot",
+    "category": "creative",
+    "url": "tool/turing-robot/index.html",
+    "description": "暂不兼容HTTPS页面 由 图灵机器人 提供技术支持。机器人具备技能：聊天对话、中英互译、数字计算、百科全书、图片搜索等",
+    "details": "暂不兼容HTTPS页面 由 图灵机器人 提供技术支持。机器人具备技能：聊天对话、中英互译、数字计算、百科全书、图片搜索等",
+    "kind": "online",
+    "references": [
+      {
+        "name": "图灵机器人",
+        "url": "http://www.tuling123.com/"
+      }
+    ],
+    "compatibility": "原工具暂不兼容 HTTPS 页面"
+  },
+  {
+    "id": "20",
+    "name": "站点崩溃页",
+    "alias": "Error Page",
+    "category": "creative",
+    "url": "error.html",
+    "description": "模仿 Windows8/10 绘制的系统崩溃自检画面",
+    "details": "模仿 Windows8/10 绘制的系统崩溃自检画面",
+    "kind": "online"
+  },
+  {
+    "id": "21",
+    "name": "元素导航页",
+    "alias": "Element Navigator",
+    "category": "creative",
+    "url": "tool/element-navigator/index.html",
+    "description": "利用元素周期表制作的炫酷导航页",
+    "details": "利用元素周期表制作的炫酷导航页",
+    "kind": "online"
+  },
+  {
+    "id": "22",
+    "name": "内容展示墙",
+    "alias": "Show Wall",
+    "category": "creative",
+    "url": "tool/show-wall/index.html",
+    "description": "由 YoungxjTools 提供技术支持。使用方块盒子布局方式展示内容，可用于展示站点的扩展功能模块（如站长工具）",
+    "details": "由 YoungxjTools 提供技术支持。使用方块盒子布局方式展示内容，可用于展示站点的扩展功能模块（如站长工具）",
+    "kind": "online",
+    "references": [
+      {
+        "name": "YoungxjTools",
+        "url": "http://tools.yum6.cn"
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "name": "帮你百度一下",
+    "alias": "\"Help You\" to Baidu",
+    "category": "creative",
+    "url": "tool/baidu-help-you/index.html",
+    "description": "暂不兼容本地和HTTPS页面 当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场",
+    "details": "暂不兼容本地和HTTPS页面 当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场",
+    "kind": "online",
+    "compatibility": "原工具暂不兼容 HTTPS 页面"
+  },
+  {
+    "id": "24",
+    "name": "ACM常用算法模板",
+    "alias": "ACM Algorithm Template",
+    "category": "dev",
+    "url": "tool/acm-template/index.html",
+    "description": "ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等",
+    "details": "ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等",
+    "kind": "online"
+  },
+  {
+    "id": "25",
+    "name": "4合1设备界面-网页预览",
+    "alias": "4in1 Preview",
+    "category": "dev",
+    "url": "tool/4in1-preview/index.html",
+    "description": "暂不兼容HTTPS页面 在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图",
+    "details": "暂不兼容HTTPS页面 在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图",
+    "kind": "online",
+    "compatibility": "原工具暂不兼容 HTTPS 页面"
+  },
+  {
+    "id": "26",
+    "name": "简易计算器",
+    "alias": "Simple Calculator",
+    "category": "convert",
+    "url": "tool/calculator/index.html",
+    "description": "就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式",
+    "details": "就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式",
+    "kind": "online"
+  },
+  {
+    "id": "27",
+    "name": "重量单位换算",
+    "alias": "Weight Scaler",
+    "category": "convert",
+    "url": "tool/weight-scaler/index.html",
+    "description": "可实现在线换算 吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ou…",
+    "details": "可实现在线换算 吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ounce)、英钱(PennyWeight)、格令(Grain)、长吨(British long ton)、短吨(US short ton)、英担(British long hundredweight)、美担(US short hundredweight)、英石(Stone)、打兰(Dram)",
+    "kind": "online"
+  },
+  {
+    "id": "28",
+    "name": "长度单位换算",
+    "alias": "Length Scaler",
+    "category": "convert",
+    "url": "tool/length-scaler/index.html",
+    "description": "可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英…",
+    "details": "可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英尺(ft)、英寸(in)、毫米(mm)、微米(um)",
+    "kind": "online"
+  },
+  {
+    "id": "29",
+    "name": "中国家庭称谓计算器",
+    "alias": "Relationship",
+    "category": "convert",
+    "url": "tool/relationship/index.html",
+    "description": "由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。 此工具只需简单地输入你和亲戚之间的关系…",
+    "details": "由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。 此工具只需简单地输入你和亲戚之间的关系，即可算出你与对方之间的相互称谓",
+    "kind": "online"
+  },
+  {
+    "id": "30",
+    "name": "JS拼音输入法",
+    "alias": "JS Pinyin Input",
+    "category": "text",
+    "url": "tool/pinyin-convertor/to-chinese.html",
+    "description": "通过JS实现的页面拼音输入法，需要加载1M的词库文件",
+    "details": "通过JS实现的页面拼音输入法，需要加载1M的词库文件",
+    "kind": "online"
+  },
+  {
+    "id": "31",
+    "name": "汉字转拼音",
+    "alias": "Chinese to Pinyin",
+    "category": "text",
+    "url": "tool/pinyin-convertor/to-pinyin.html",
+    "description": "可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成…",
+    "details": "可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成（借助一些分词工具效果会更好），然后做成接口给前端调用",
+    "kind": "online"
+  },
+  {
+    "id": "32",
+    "name": "汉字转拼音/语音",
+    "alias": "Chinese to Pinyin - New",
+    "category": "text",
+    "url": "tool/ch-to-pinyin/index.html",
+    "description": "此版本为优化版，无需加载1M词库，同时由 百度语音 提供朗读API支持",
+    "details": "此版本为优化版，无需加载1M词库，同时由 百度语音 提供朗读API支持",
+    "kind": "online",
+    "references": [
+      {
+        "name": "百度语音",
+        "url": "https://tts.baidu.com/text2audio"
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "name": "JSFUCK混淆编码生成器",
+    "alias": "JSFuck",
+    "category": "dev",
+    "url": "tool/jsfuck/index.html",
+    "description": "此工具可以把你的Javascript代码转化成只有6个字符 []()!+ 的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可…",
+    "details": "此工具可以把你的Javascript代码转化成只有6个字符 []()!+ 的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可以作为一些简单的保密措施，但是一般会增加文件大小，不建议在大部分位置采用",
+    "kind": "online"
+  },
+  {
+    "id": "34",
+    "name": "时间戳转换器",
+    "alias": "Timestamp Converter",
+    "category": "convert",
+    "url": "tool/timestamp/index.html",
+    "description": "北京时间与时间戳之间的相互转换",
+    "details": "北京时间与时间戳之间的相互转换",
+    "kind": "online"
+  },
+  {
+    "id": "35",
+    "name": "摩斯电码转换器",
+    "alias": "Morse",
+    "category": "convert",
+    "url": "tool/morse/index.html",
+    "description": "支持中文字符的摩斯密码转换器，并提供电报机播报音支持",
+    "details": "支持中文字符的摩斯密码转换器，并提供电报机播报音支持",
+    "kind": "online"
+  },
+  {
+    "id": "36",
+    "name": "易语言代码解析器",
+    "alias": "E Analyser",
+    "category": "dev",
+    "url": "tool/e-analyser/index.html",
+    "description": "易语言代码在线解析、语法高亮",
+    "details": "易语言代码在线解析、语法高亮",
+    "kind": "online"
+  },
+  {
+    "id": "37",
+    "name": "hexo + matery",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/hexo-matery-template",
+    "description": "docker 一键部署 Hexo 博客 ：matery 主题",
+    "details": "docker 一键部署 Hexo 博客 ：matery 主题",
+    "kind": "repo"
+  },
+  {
+    "id": "38",
+    "name": "trojan",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/trojan-docker",
+    "description": "docker 一键部署 trojan 服务端 ：自建 VPS 科学上网",
+    "details": "docker 一键部署 trojan 服务端 ：自建 VPS 科学上网",
+    "kind": "repo"
+  },
+  {
+    "id": "39",
+    "name": "ChatGPT",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/Visuals-AI/chatgpt-docker",
+    "description": "docker 一键部署 ChatGPT 服务端",
+    "details": "docker 一键部署 ChatGPT 服务端",
+    "kind": "repo"
+  },
+  {
+    "id": "40",
+    "name": "bitwarden",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/bitwarden-docker",
+    "description": "docker 一键部署密码管理工具",
+    "details": "docker 一键部署密码管理工具",
+    "kind": "repo"
+  },
+  {
+    "id": "41",
+    "name": "vscode-web",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/vscode-web-docker",
+    "description": "docker 一键部署 vscode-web ：使用浏览器远程开发",
+    "details": "docker 一键部署 vscode-web ：使用浏览器远程开发",
+    "kind": "repo"
+  },
+  {
+    "id": "42",
+    "name": "kali",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/kali-docker",
+    "description": "docker 一键部署 kali 渗透测试环境",
+    "details": "docker 一键部署 kali 渗透测试环境",
+    "kind": "repo"
+  },
+  {
+    "id": "43",
+    "name": "linux-os",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/linux-os-docker",
+    "description": "docker 一键部署 linux 纯净系统集",
+    "details": "docker 一键部署 linux 纯净系统集",
+    "kind": "repo"
+  },
+  {
+    "id": "44",
+    "name": "jellyfin",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/jellyfin-docker",
+    "description": "docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支…",
+    "details": "docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支持内网穿透，支持电视投屏！）",
+    "kind": "repo"
+  },
+  {
+    "id": "45",
+    "name": "calibre",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/calibre-docker",
+    "description": "docker 一键部署 calibre 在线书库",
+    "details": "docker 一键部署 calibre 在线书库",
+    "kind": "repo"
+  },
+  {
+    "id": "46",
+    "name": "mStream",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/mstream-docker",
+    "description": "docker 一键部署 mStream 私人云音乐",
+    "details": "docker 一键部署 mStream 私人云音乐",
+    "kind": "repo"
+  },
+  {
+    "id": "47",
+    "name": "seafile",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/seafile-docker",
+    "description": "docker 一键部署 seafile 私人云盘",
+    "details": "docker 一键部署 seafile 私人云盘",
+    "kind": "repo"
+  },
+  {
+    "id": "48",
+    "name": "qBitTorrent",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/qBitTorrent-docker",
+    "description": "docker 一键部署 VPS-BT 离线下载",
+    "details": "docker 一键部署 VPS-BT 离线下载",
+    "kind": "repo"
+  },
+  {
+    "id": "49",
+    "name": "gitbook-server",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/gitbook-server-docker",
+    "description": "docker 一键部署 GitBook 服务器",
+    "details": "docker 一键部署 GitBook 服务器",
+    "kind": "repo"
+  },
+  {
+    "id": "50",
+    "name": "JIRA",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/jira-docker",
+    "description": "JIRA 项目的 Docker 部署方案。",
+    "details": "JIRA 项目的 Docker 部署方案。",
+    "kind": "repo"
+  },
+  {
+    "id": "51",
+    "name": "Gitlab",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/gitlab-docker",
+    "description": "GitLab 项目的 Docker 部署方案。",
+    "details": "GitLab 项目的 Docker 部署方案。",
+    "kind": "repo"
+  },
+  {
+    "id": "52",
+    "name": "Nexus",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/nexus-docker",
+    "description": "docker 一键部署 nexus 仓库",
+    "details": "docker 一键部署 nexus 仓库",
+    "kind": "repo"
+  },
+  {
+    "id": "53",
+    "name": "CMDB",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/bk-cmdb-docker",
+    "description": "docker 一键部署 蓝鲸 CMDB",
+    "details": "docker 一键部署 蓝鲸 CMDB",
+    "kind": "repo"
+  },
+  {
+    "id": "54",
+    "name": "docker 一键部署 ARK 方舟-生存进化",
+    "alias": "ark-server-docker",
+    "category": "deploy",
+    "url": "https://github.com/lyy289065406/ark-server-docker",
+    "description": "此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器",
+    "details": "此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器",
+    "kind": "repo"
+  },
+  {
+    "id": "55",
+    "name": "Github Pages 在线音乐播放器",
+    "alias": "Github Music Player",
+    "category": "creative",
+    "url": "https://github.com/EXP-Tools/github-pages-music-player",
+    "description": "无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器",
+    "details": "无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器",
+    "kind": "repo"
+  },
+  {
+    "id": "56",
+    "name": "2048",
+    "alias": "2048",
+    "category": "creative",
+    "url": "game/2048/index.html",
+    "description": "通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！",
+    "details": "通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！",
+    "kind": "online"
+  },
+  {
+    "id": "57",
+    "name": "猜数小游戏",
+    "alias": "Guess Number",
+    "category": "creative",
+    "url": "game/guess-num/index.html",
+    "description": "用最快的速度猜中1-100之间的一个数字",
+    "details": "用最快的速度猜中1-100之间的一个数字",
+    "kind": "online"
+  },
+  {
+    "id": "58",
+    "name": "今天吃什么",
+    "alias": "What to eat today ?",
+    "category": "creative",
+    "url": "game/eat-what/index.html",
+    "description": "这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！",
+    "details": "这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！",
+    "kind": "online"
+  },
+  {
+    "id": "59",
+    "name": "滑稽轰炸机",
+    "alias": "Funny Bomb",
+    "category": "creative",
+    "url": "game/funny-bomb/index.html",
+    "description": "泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~",
+    "details": "泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~",
+    "kind": "online"
+  },
+  {
+    "id": "60",
+    "name": "飞崩的小鸟",
+    "alias": "FlappyBird",
+    "category": "creative",
+    "url": "game/flappy-bird/index.html",
+    "description": "通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分",
+    "details": "通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分",
+    "kind": "online"
+  },
+  {
+    "id": "61",
+    "name": "经典扫雷",
+    "alias": "Minesweeper",
+    "category": "creative",
+    "url": "game/mine-sweep/index.html",
+    "description": "一代人的回忆~ Windows经典扫雷",
+    "details": "一代人的回忆~ Windows经典扫雷",
+    "kind": "online"
+  },
+  {
+    "id": "62",
+    "name": "白色禁区",
+    "alias": "Don't touch the white block !!!",
+    "category": "creative",
+    "url": "game/dont-touch-white/index.html",
+    "description": "你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧",
+    "details": "你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧",
+    "kind": "online"
+  }
+]
