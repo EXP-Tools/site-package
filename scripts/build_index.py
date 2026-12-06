@@ -20,11 +20,9 @@ def icon(name, cls=''):
 def build():
     tools = json.loads((ROOT / 'data/tools.json').read_text(encoding='utf-8'))
     assert len({tool['id'] for tool in tools}) == len(tools)
-    order = {category: index for index, category in enumerate(CATEGORIES)}
-    tools.sort(key=lambda tool: (order[tool['category']], int(tool['id'])))
     cards = []
     e = html.escape
-    for position, tool in enumerate(tools):
+    for position, tool in enumerate(reversed(tools)):
         if not tool['url'].startswith(('https://', 'http://')):
             assert (ROOT / tool['url']).is_file(), tool['url']
         label, _ = CATEGORIES[tool['category']]
