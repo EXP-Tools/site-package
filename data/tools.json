@@ -401,9 +401,9 @@
     "name": "trojan",
     "alias": "Github",
     "category": "deploy",
-    "url": "https://github.com/lyy289065406/trojan-docker",
-    "description": "docker 一键部署 trojan 服务端 ：自建 VPS 科学上网",
-    "details": "docker 一键部署 trojan 服务端 ：自建 VPS 科学上网",
+    "url": "https://github.com/EXP-Tools/trojan-docker",
+    "description": "用 Docker Compose 部署海伦 Trojan 代理，支持 IPv4、IPv6 和 Web 管理面板。",
+    "details": "用 Docker Compose 部署海伦 Trojan 代理，支持域名、公网 IPv4 和 IPv6。通过 Web 管理面板管理代理用户、会话和证书，并查看流量。",
     "kind": "repo"
   },
   {
@@ -572,8 +572,8 @@
     "alias": "Github Music Player",
     "category": "creative",
     "url": "https://github.com/EXP-Tools/github-pages-music-player",
-    "description": "无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器",
-    "details": "无需部署服务器后台，把 MP3 上传到仓库后，Github Pages 可以直接加载音乐文件并播放，支持歌词和专辑图片展示、支持登录保护，绝对的白嫖神器",
+    "description": "通过 GitHub Pages 搭建个人 MP3 曲库，支持歌曲搜索、同步歌词和收藏，无需部署后端。",
+    "details": "通过 GitHub Pages 播放仓库里的 MP3，无需部署后端。支持按歌名、歌手和专辑搜索，以及同步歌词、封面、播放队列和浏览器本地收藏。",
     "kind": "repo"
   },
   {
@@ -645,5 +645,55 @@
     "description": "你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧",
     "details": "你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧",
     "kind": "online"
+  },
+  {
+    "id": "63",
+    "name": "大富翁 4 联机版",
+    "alias": "rich4-online-release",
+    "category": "creative",
+    "url": "https://github.com/EXP-Games/rich4-online-release",
+    "description": "支持 Windows、Android 和浏览器跨端联机，提供经典地图、随机路线和单机存档。",
+    "details": "大富翁 4 联机重制版，提供 Windows、Android 和浏览器版本，支持跨端联机、八张经典地图、八种主题随机路线和单机存档。",
+    "kind": "repo"
+  },
+  {
+    "id": "64",
+    "name": "口袋妖怪 ROM 合集",
+    "alias": "Pokemon-Roms",
+    "category": "creative",
+    "url": "https://github.com/EXP-Games/Pokemon-Roms",
+    "description": "收录口袋妖怪（宝可梦）系列的游戏 ROM，可配合模拟器使用。",
+    "details": "收录口袋妖怪（宝可梦）系列的游戏 ROM，可配合模拟器使用。",
+    "kind": "repo"
+  },
+  {
+    "id": "65",
+    "name": "童年老游戏 ROM 合集",
+    "alias": "OldGame-Roms",
+    "category": "creative",
+    "url": "https://github.com/EXP-Games/OldGame-Roms",
+    "description": "收录童年经典老游戏的 ROM，可配合模拟器重温。",
+    "details": "收录童年经典老游戏的 ROM，可配合模拟器重温。",
+    "kind": "repo"
+  },
+  {
+    "id": "66",
+    "name": "Epassword 本地密码管理器",
+    "alias": "Epassword",
+    "category": "dev",
+    "url": "https://github.com/EXP-Tools/Epassword",
+    "description": "用加密 Excel 文件保存密码，支持一次性验证码（OTP）和 Chrome 自动填充。",
+    "details": "面向 Windows 和 macOS 的本地密码管理器，用加密 Excel 文件保存密码和 OTP 密钥，支持 Chrome 自动填充、加密分享及导入导出。",
+    "kind": "repo"
+  },
+  {
+    "id": "67",
+    "name": "微信 Markdown 编辑器",
+    "alias": "WeChat-Markdown-Editor",
+    "category": "text",
+    "url": "https://github.com/EXP-Tools/WeChat-Markdown-Editor",
+    "description": "把 Markdown 实时排版成微信公众号图文，支持自定义 CSS、图片上传和草稿自动保存。",
+    "details": "用于微信公众号写作和排版，实时预览 Markdown 文档，支持自定义主题色和 CSS、图片上传、草稿自动保存，以及文件导入和导出。",
+    "kind": "repo"
   }
 ]
