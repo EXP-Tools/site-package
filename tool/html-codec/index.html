@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101419">
+  <meta name="description" content="在普通文本和 HTML 实体之间转换，支持命名实体和数字实体。">
+  <title>HTML 编解码 · 眈眈探求</title>
+  <link rel="icon" href="../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../base/css/tool-workspace.css">
+  <script src="../../base/js/tool-workspace.js" defer></script>
+  <script src="../../base/js/text-codec.js" defer></script>
+</head>
+<body>
+  <header class="tool-header"><div class="tool-shell"><a href="../../index.html">← 返回工具箱</a></div></header>
+  <main class="tool-shell tool-main" data-codec="html">
+    <header class="tool-intro"><h1>HTML 编解码</h1><p>在普通文本和 HTML 实体之间转换，支持命名实体和数字实体。</p></header>
+    <div class="tool-grid">
+      <section class="tool-panel">
+        <div class="panel-heading"><label class="panel-title" for="codec-input">输入</label><button type="button" id="clear-codec">清空</button></div>
+        <textarea id="codec-input" placeholder="粘贴原文、HTML 片段或实体，例如 &amp;lt;" spellcheck="false"></textarea>
+        <div class="tool-actions"><button class="primary" type="button" data-operation="encode">编码</button><button type="button" data-operation="decode">解码</button></div>
+      </section>
+      <section class="tool-panel">
+        <div class="panel-heading"><label class="panel-title" for="codec-output">转换结果</label><button type="button" data-copy="#codec-output" data-status="#tool-status">复制结果</button></div>
+        <textarea id="codec-output" placeholder="转换结果会显示在这里" readonly spellcheck="false"></textarea>
+      </section>
+    </div>
+    <p class="tool-status" id="tool-status" role="status"></p>
+    <noscript><p class="tool-status">此工具需要启用 JavaScript。</p></noscript>
+  </main>
+</body>
+</html>

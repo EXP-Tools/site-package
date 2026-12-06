@@ -780,5 +780,38 @@
       }
     ],
     "artwork": "base/img/cards/68.webp"
+  },
+  {
+    "id": "69",
+    "name": "IP 归属地查询",
+    "alias": "IP Geolocation IPv4 IPv6 ASN IDC NAT VPN IP 风险 封禁",
+    "category": "intel",
+    "url": "tool/ip-location/index.html",
+    "description": "查询公网 IP 地图位置、网络类型与在线威胁情报，辅助封禁判断。",
+    "details": "支持 IPv4 和 IPv6，显示归属地地图、ASN、机房和代理信号，并查询 OTX 威胁情报。可接入 ipapi.is 查询滥用记录和出口服务。",
+    "kind": "online",
+    "artwork": "base/img/cards/69.webp"
+  },
+  {
+    "id": "70",
+    "name": "HTML 编解码",
+    "alias": "HTML Entity Encode Decode 实体转义",
+    "category": "dev",
+    "url": "tool/html-codec/index.html",
+    "description": "将 HTML 特殊字符转为实体，也可还原命名实体和数字实体。",
+    "details": "在本地浏览器执行 HTML 实体编码和解码，支持命名实体、十进制和十六进制数字实体。",
+    "kind": "online",
+    "artwork": "base/img/cards/70.webp"
+  },
+  {
+    "id": "71",
+    "name": "Base64 编解码",
+    "alias": "Base64 Encode Decode UTF-8 Base64URL",
+    "category": "convert",
+    "url": "tool/base64/index.html",
+    "description": "在 UTF-8 文本和 Base64 之间转换，支持解码 Base64URL。",
+    "details": "在本地浏览器执行 Base64 编码和解码，支持中文、表情以及 URL 安全的 Base64 输入。",
+    "kind": "online",
+    "artwork": "base/img/cards/71.webp"
   }
 ]

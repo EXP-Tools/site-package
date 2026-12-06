@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101419">
+  <meta name="description" content="查询公网 IP 的地图位置、ASN、网络类型和在线威胁情报，供人工封禁判断。">
+  <title>IP 归属地查询 · 眈眈探求</title>
+  <link rel="icon" href="../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../base/css/tool-workspace.css">
+  <script src="ip.js" defer></script>
+</head>
+<body>
+  <header class="tool-header"><div class="tool-shell"><a href="../../index.html">← 返回工具箱</a></div></header>
+  <main class="tool-shell tool-main">
+    <header class="tool-intro"><h1>IP 归属地查询</h1><p>查看 IPv4 或 IPv6 的地图位置、网络类型与威胁情报，辅助判断是否封禁。</p></header>
+    <section class="tool-panel" aria-labelledby="ip-query-title">
+      <div class="panel-heading"><h2 id="ip-query-title">查询公网 IP</h2></div>
+      <form id="ip-form" class="ip-form" novalidate>
+        <label class="field-label" for="ip-address">IP 地址</label>
+        <div class="query-row">
+          <input id="ip-address" type="text" placeholder="例如 8.8.8.8 或 2001:4860:4860::8888" maxlength="64" autocomplete="off" spellcheck="false" required>
+          <button class="primary" type="submit">查询 IP</button><button type="button" id="my-ip">查询本机公网 IP</button>
+        </div>
+        <details class="ip-options">
+          <summary>高级查询 · 滥用记录和出口服务</summary>
+          <label class="field-label" for="ip-lookup-key">ipapi.is 只读查询密钥</label>
+          <input id="ip-lookup-key" type="password" placeholder="ro_…" autocomplete="off" spellcheck="false" aria-describedby="ip-key-help">
+          <p class="tool-help" id="ip-key-help">可选。使用自己的 <a href="https://ipapi.is/developers.html#authentication" target="_blank" rel="noopener noreferrer">ipapi.is 只读查询密钥</a>查询滥用记录、网段登记和已识别的共享出口。密钥仅发送给 ipapi.is，页面不会保存。</p>
+        </details>
+      </form>
+      <p class="tool-help">查询的 IP 会发送给 <a href="https://ip.sb/api/" target="_blank" rel="noopener noreferrer">IP.SB</a>、<a href="https://ipquery.io/developers/fields/" target="_blank" rel="noopener noreferrer">IPQuery</a> 和 <a href="https://otx.alienvault.com/" target="_blank" rel="noopener noreferrer">OTX</a>。填写只读密钥后也会查询 ipapi.is。地图使用估算坐标。</p>
+    </section>
+    <p class="tool-status" id="ip-status" role="status"></p>
+    <div class="ip-report" id="ip-result" hidden>
+      <section class="tool-panel" aria-labelledby="ip-risk-title">
+        <div class="panel-heading ip-report-heading"><h2 id="ip-risk-title">网络类型与封禁参考</h2><code id="ip-checked-address"></code></div>
+        <p class="ip-guidance" id="ip-guidance"></p>
+        <dl id="ip-risk-fields" class="ip-fields"></dl>
+        <h3 class="ip-subheading">检测信号</h3>
+        <dl id="ip-signals" class="ip-fields"></dl>
+        <p class="tool-help">公开数据通常无法确认实际使用者或 NAT 架构。检测会受数据覆盖和更新时间影响，封禁前请核对站内日志。</p>
+      </section>
+      <section class="tool-panel" aria-labelledby="ip-threat-title">
+        <div class="panel-heading"><h2 id="ip-threat-title">在线威胁情报</h2></div>
+        <dl id="ip-threat-fields" class="ip-fields"></dl>
+        <ul id="ip-threat-reports" class="ip-threat-reports" hidden></ul>
+        <p class="tool-help">OTX 情报记录可能涉及历史事件、公共服务或共享出口。封禁前可对照记录时间、上下文和站内日志。</p>
+        <div class="ip-links" id="ip-threat-links" hidden>
+          <a id="ip-otx-report" target="_blank" rel="noopener noreferrer">OTX 情报详情 ↗</a>
+          <a id="ip-abuse-report" target="_blank" rel="noopener noreferrer">AbuseIPDB 公开举报 ↗</a>
+        </div>
+      </section>
+      <section class="tool-panel" aria-labelledby="ip-result-title">
+        <div class="panel-heading"><h2 id="ip-result-title">归属与登记信息</h2></div>
+        <dl id="ip-fields" class="ip-fields"></dl>
+      </section>
+      <section class="tool-panel" aria-labelledby="ip-map-title">
+        <div class="panel-heading ip-report-heading">
+          <h2 id="ip-map-title">归属地地图</h2>
+          <div class="ip-links" id="ip-map-links" hidden>
+            <a id="ip-google-map" target="_blank" rel="noopener noreferrer">Google 地图 ↗</a>
+            <a id="ip-amap" target="_blank" rel="noopener noreferrer">高德地图 ↗</a>
+          </div>
+        </div>
+        <p class="ip-map-caption" id="ip-map-caption"></p>
+        <iframe id="ip-map-frame" class="ip-map-frame" title="IP 归属地估算地图 · OpenStreetMap" referrerpolicy="no-referrer" hidden></iframe>
+      </section>
+    </div>
+    <noscript><p class="tool-status">此工具需要启用 JavaScript。</p></noscript>
+  </main>
+</body>
+</html>

@@ -19,6 +19,9 @@ QUICK_LINKS = (
     ('63', '大富翁 4 联机版', 'sparkles'),
     ('55', '在线音乐播放器', 'sparkles'),
     ('38', 'Trojan 代理', 'box'),
+    ('69', 'IP 归属地查询', 'radar'),
+    ('70', 'HTML 编解码', 'code'),
+    ('71', 'Base64 编解码', 'swap'),
 )
 
 
@@ -55,7 +58,9 @@ def build():
     quick = []
     for tool_id, title, glyph in QUICK_LINKS:
         tool = tools_by_id[tool_id]
-        quick.append('<a href="%s" target="_blank" rel="noopener noreferrer" data-open="%s">%s<span>%s</span>%s</a>' % (e(tool['url']), e(tool_id), icon(glyph), e(title), icon('arrow')))
+        artwork = tool.get('artwork')
+        thumb = '<span class="quick-thumb" style="background-image: url(\'%s\')" aria-hidden="true"></span>' % quote(artwork) if artwork else icon(glyph)
+        quick.append('<a href="%s" target="_blank" rel="noopener noreferrer" data-open="%s">%s<span>%s</span>%s</a>' % (e(tool['url']), e(tool_id), thumb, e(title), icon('arrow')))
     template = (ROOT / 'base/templates/home.html').read_text(encoding='utf-8')
     for key, value in {'cards': '\n'.join(cards), 'categories': categories, 'quick': ''.join(quick), 'count': str(len(tools))}.items():
         template = template.replace('{{' + key + '}}', value)
