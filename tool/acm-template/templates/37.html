@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>Bellman-ford算法求单源最短路径 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#37">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="36.html" rel="prev"><span class="step-label">← 上一题</span><span><b>36</b> Dijkstra算法求单源最短路径</span></a>
+      <span class="page-number" aria-label="第 37 份，共 47 份">37 / 47</span>
+      <a class="page-step next" href="38.html" rel="next"><span class="step-label">→ 下一题</span><span><b>38</b> Floyd-Warshall算法求每对节点间最短路径</span></a>
+    </nav>
+          <article class="template" id="37" aria-labelledby="template-37">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">37</span><a href="../index.html#topic-graphs">图论</a></div>
+              <h1 id="template-37">Bellman-ford算法求单源最短路径</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>result=Bellman_ford(Graph G,int n,int s,int t,int path[],int success);</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>G：</code> 图，用邻接矩阵表示</p>
+    <p><code>n：</code> 图的顶点个数</p>
+    <p><code>s：</code> 开始节点</p>
+    <p><code>t：</code> 目标节点</p>
+    <p><code>path[]：</code> 用于返回由开始节点到目标节点的路径</p>
+    <p><code>success：</code> 函数是否执行成功</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>最短路径长度</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>输入的图的权可以为负，如果存在一个从源点可达的权为负的回路则success=0</p>
+    <p>顶点标号从0开始</p>
+    <p>用如下方法打印路径：
+    i=t;
+    while (i!=s)
+        {
+        printf(&quot;%d&lt;--&quot;,i+1);
+        i=path[i];
+        }
+    printf(&quot;%d\n&quot;,s+1);</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="Bellman-ford算法求单源最短路径 源程序"><code><span class="kt">int</span><span class="w"> </span><span class="nf">Bellman_ford</span><span class="p">(</span><span class="n">Graph</span><span class="w"> </span><span class="n">G</span><span class="p">,</span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="p">,</span><span class="kt">int</span><span class="w"> </span><span class="n">t</span><span class="p">,</span><span class="kt">int</span><span class="w"> </span><span class="n">path</span><span class="p">[],</span><span class="kt">int</span><span class="w"> </span><span class="n">success</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="n">j</span><span class="p">,</span><span class="n">k</span><span class="p">,</span><span class="n">d</span><span class="p">[</span><span class="n">max_vertexes</span><span class="p">];</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">n</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="n">infinity</span><span class="p">;</span><span class="n">path</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">=</span><span class="mi">0</span><span class="p">;}</span>
+<span class="w">    </span><span class="n">d</span><span class="p">[</span><span class="n">s</span><span class="p">]</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="n">k</span><span class="o">&lt;</span><span class="n">n</span><span class="p">;</span><span class="n">k</span><span class="o">++</span><span class="p">)</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">n</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">)</span>
+<span class="w">            </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">j</span><span class="o">&lt;</span><span class="n">n</span><span class="p">;</span><span class="n">j</span><span class="o">++</span><span class="p">)</span>
+<span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="n">j</span><span class="p">]</span><span class="o">&gt;</span><span class="n">d</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">G</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">])</span><span class="w"> </span><span class="p">{</span><span class="n">d</span><span class="p">[</span><span class="n">j</span><span class="p">]</span><span class="o">=</span><span class="n">d</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">G</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">];</span><span class="n">path</span><span class="p">[</span><span class="n">j</span><span class="p">]</span><span class="o">=</span><span class="n">i</span><span class="p">;}</span>
+<span class="w">    </span><span class="n">success</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">n</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">)</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">j</span><span class="o">&lt;</span><span class="n">n</span><span class="p">;</span><span class="n">j</span><span class="o">++</span><span class="p">)</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="n">j</span><span class="p">]</span><span class="o">&gt;</span><span class="n">d</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">+</span><span class="n">G</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">])</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">success</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">d</span><span class="p">[</span><span class="n">t</span><span class="p">];</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

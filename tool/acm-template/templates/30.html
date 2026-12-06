@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>模取幂运算 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#30">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="29.html" rel="prev"><span class="step-label">← 上一题</span><span><b>29</b> 返回x的二进制表示中从低到高的第i位</span></a>
+      <span class="page-number" aria-label="第 30 份，共 47 份">30 / 47</span>
+      <a class="page-step next" href="31.html" rel="next"><span class="step-label">→ 下一题</span><span><b>31</b> 求解模线性方程</span></a>
+    </nav>
+          <article class="template" id="30" aria-labelledby="template-30">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">30</span><a href="../index.html#topic-number-theory">数论</a></div>
+              <h1 id="template-30">模取幂运算</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>result=Modular_Expoent(int a,int b,int n);</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>a、b、n：</code> a^b mod n 的对应参数</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>a^b mod n 的值</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>需要BitLength和BitAt</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="模取幂运算 源程序"><code><span class="kt">int</span><span class="w"> </span><span class="nf">Modular_Expoent</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">,</span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BitLength</span><span class="p">(</span><span class="n">b</span><span class="p">);</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">--</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">y</span><span class="o">*</span><span class="n">y</span><span class="p">)</span><span class="o">%</span><span class="n">n</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">BitAt</span><span class="p">(</span><span class="n">b</span><span class="p">,</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">        </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">y</span><span class="o">*</span><span class="n">a</span><span class="p">)</span><span class="o">%</span><span class="n">n</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">y</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

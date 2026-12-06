@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>二叉树 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#47">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="46.html" rel="prev"><span class="step-label">← 上一题</span><span><b>46</b> 链栈</span></a>
+      <span class="page-number" aria-label="第 47 份，共 47 份">47 / 47</span>
+
+    </nav>
+          <article class="template" id="47" aria-labelledby="template-47">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">47</span><a href="../index.html#topic-structures">数据结构</a></div>
+              <h1 id="template-47">二叉树</h1>
+            </header>
+            <div class="template-body">
+
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="二叉树 源程序"><code><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">bitnode</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">data</span><span class="p">;</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">bitnode</span><span class="w"> </span><span class="o">*</span><span class="n">lchild</span><span class="p">,</span><span class="w"> </span><span class="o">*</span><span class="n">rchild</span><span class="p">;</span>
+<span class="p">}</span><span class="n">bitnode</span><span class="p">,</span><span class="w"> </span><span class="o">*</span><span class="n">bitree</span><span class="p">;</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">createbitree</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">n</span><span class="p">)</span>
+<span class="n">bitnode</span><span class="w"> </span><span class="o">**</span><span class="w"> </span><span class="n">t</span><span class="p">;</span>
+<span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">n</span><span class="p">;</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">x</span><span class="p">;</span>
+<span class="w">    </span><span class="n">bitnode</span><span class="w"> </span><span class="o">*</span><span class="n">q</span><span class="p">;</span>
+<span class="w">    </span><span class="o">*</span><span class="n">n</span><span class="o">=*</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;</span><span class="se">\n</span><span class="s"> Input %d DATA:&quot;</span><span class="p">,</span><span class="o">*</span><span class="n">n</span><span class="p">);</span>
+<span class="w">    </span><span class="n">x</span><span class="o">=</span><span class="n">getchar</span><span class="p">();</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">x</span><span class="o">!=</span><span class="sc">&#39;\n&#39;</span><span class="p">)</span><span class="w"> </span><span class="n">getchar</span><span class="p">();</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="o">==</span><span class="sc">&#39;\n&#39;</span><span class="p">)</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="n">q</span><span class="o">=</span><span class="p">(</span><span class="n">bitnode</span><span class="o">*</span><span class="p">)</span><span class="n">malloc</span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">bitnode</span><span class="p">));</span>
+<span class="w">    </span><span class="n">q</span><span class="o">-&gt;</span><span class="n">data</span><span class="o">=</span><span class="n">x</span><span class="p">;</span>
+<span class="w">    </span><span class="n">q</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="o">=</span><span class="nb">NULL</span><span class="p">;</span>
+<span class="w">    </span><span class="n">q</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="o">=</span><span class="nb">NULL</span><span class="p">;</span>
+<span class="w">    </span><span class="o">*</span><span class="n">t</span><span class="o">=</span><span class="n">q</span><span class="p">;</span>
+<span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot; This Address is: %o, Data is: %c,</span><span class="se">\n</span><span class="s"> Left Pointer is: %o, Right Pointer is: %o&quot;</span><span class="p">,</span><span class="n">q</span><span class="p">,</span><span class="n">q</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">,</span><span class="n">q</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="p">,</span><span class="n">q</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="p">);</span>
+<span class="w">    </span><span class="n">createbitree</span><span class="p">(</span><span class="o">&amp;</span><span class="n">q</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="p">,</span><span class="n">n</span><span class="p">);</span>
+<span class="w">    </span><span class="n">createbitree</span><span class="p">(</span><span class="o">&amp;</span><span class="n">q</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="p">,</span><span class="n">n</span><span class="p">);</span>
+<span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="n">visit</span><span class="p">(</span><span class="n">e</span><span class="p">)</span>
+<span class="n">bitnode</span><span class="w"> </span><span class="o">*</span><span class="n">e</span><span class="p">;</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot; Address: %o, Data: %c, Left Pointer: %o, Right Pointer: %o</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="n">e</span><span class="p">,</span><span class="n">e</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">,</span><span class="n">e</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="p">,</span><span class="n">e</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="n">preordertraverse</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+<span class="n">bitnode</span><span class="w"> </span><span class="o">*</span><span class="n">t</span><span class="p">;</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="n">visit</span><span class="p">(</span><span class="n">t</span><span class="p">);</span>
+<span class="w">        </span><span class="n">preordertraverse</span><span class="p">(</span><span class="n">t</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="p">);</span>
+<span class="w">        </span><span class="n">preordertraverse</span><span class="p">(</span><span class="n">t</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="p">);</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">   </span><span class="k">else</span>
+<span class="w">     </span><span class="k">return</span><span class="w"> </span><span class="p">;</span>
+<span class="p">}</span>
+<span class="kt">void</span><span class="w"> </span><span class="n">countleaf</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="n">c</span><span class="p">)</span>
+<span class="n">bitnode</span><span class="w"> </span><span class="o">*</span><span class="n">t</span><span class="p">;</span>
+<span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">c</span><span class="p">;</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">t</span><span class="o">!=</span><span class="nb">NULL</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">t</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="o">==</span><span class="nb">NULL</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">t</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="o">==</span><span class="nb">NULL</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span><span class="o">*</span><span class="n">c</span><span class="o">=*</span><span class="n">c</span><span class="o">+</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="n">countleaf</span><span class="p">(</span><span class="n">t</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="p">,</span><span class="n">c</span><span class="p">);</span>
+<span class="w">    </span><span class="n">countleaf</span><span class="p">(</span><span class="n">t</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="p">,</span><span class="n">c</span><span class="p">);</span>
+<span class="p">}</span>
+<span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">treehigh</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+<span class="n">bitnode</span><span class="w"> </span><span class="o">*</span><span class="n">t</span><span class="p">;</span>
+<span class="p">{</span>
+<span class="w">   </span><span class="kt">int</span><span class="w"> </span><span class="n">lh</span><span class="p">,</span><span class="n">rh</span><span class="p">,</span><span class="n">h</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">t</span><span class="o">==</span><span class="nb">NULL</span><span class="p">)</span>
+<span class="w">        </span><span class="n">h</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">else</span>
+<span class="w">       </span><span class="p">{</span>
+<span class="w">        </span><span class="n">lh</span><span class="o">=</span><span class="n">treehigh</span><span class="p">(</span><span class="n">t</span><span class="o">-&gt;</span><span class="n">lchild</span><span class="p">);</span>
+<span class="w">        </span><span class="n">rh</span><span class="o">=</span><span class="n">treehigh</span><span class="p">(</span><span class="n">t</span><span class="o">-&gt;</span><span class="n">rchild</span><span class="p">);</span>
+<span class="w">        </span><span class="n">h</span><span class="o">=</span><span class="p">(</span><span class="n">lh</span><span class="o">&gt;</span><span class="n">rh</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">lh</span><span class="o">:</span><span class="n">rh</span><span class="p">)</span><span class="o">+</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">h</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">main</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">bitnode</span><span class="w"> </span><span class="o">*</span><span class="n">t</span><span class="p">;</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">count</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">   </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;</span><span class="se">\n</span><span class="s"> Please input TREE Data:</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="n">createbitree</span><span class="p">(</span><span class="o">&amp;</span><span class="n">t</span><span class="p">,</span><span class="o">&amp;</span><span class="n">n</span><span class="p">);</span>
+<span class="w">   </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;</span><span class="se">\n</span><span class="s"> This is TREE struct: </span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="n">preordertraverse</span><span class="p">(</span><span class="n">t</span><span class="p">);</span>
+<span class="w">   </span><span class="n">countleaf</span><span class="p">(</span><span class="n">t</span><span class="p">,</span><span class="o">&amp;</span><span class="n">count</span><span class="p">);</span>
+<span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;</span><span class="se">\n</span><span class="s"> This TREE has %d leaves &quot;</span><span class="p">,</span><span class="n">count</span><span class="p">);</span>
+<span class="w">   </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot; , High of The TREE is: %d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="n">treehigh</span><span class="p">(</span><span class="n">t</span><span class="p">));</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

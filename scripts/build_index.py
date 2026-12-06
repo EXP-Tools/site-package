@@ -11,6 +11,15 @@ CATEGORIES = {
     'intel': ('数据情报', 'radar'), 'creative': ('创意娱乐', 'sparkles'),
 }
 KINDS = {'online': '在线工具', 'repo': '项目仓库', 'service': '站点服务'}
+QUICK_LINKS = (
+    ('66', 'Epassword', 'box'),
+    ('4', 'JSON 可视化', 'code'),
+    ('65', '童年老游戏', 'sparkles'),
+    ('64', '口袋妖怪', 'sparkles'),
+    ('63', '大富翁 4 联机版', 'sparkles'),
+    ('55', '在线音乐播放器', 'sparkles'),
+    ('38', 'Trojan 代理', 'box'),
+)
 
 
 def icon(name, cls=''):
@@ -19,7 +28,8 @@ def icon(name, cls=''):
 
 def build():
     tools = json.loads((ROOT / 'data/tools.json').read_text(encoding='utf-8'))
-    assert len({tool['id'] for tool in tools}) == len(tools)
+    tools_by_id = {tool['id']: tool for tool in tools}
+    assert len(tools_by_id) == len(tools)
     cards = []
     e = html.escape
     for position, tool in enumerate(reversed(tools)):
@@ -43,9 +53,9 @@ def build():
 </article>'''.format(id=e(tool['id']), order=position, category=tool['category'], kind=tool['kind'], name=e(tool['name']), search=e(search, quote=True), artwork_style=artwork_style, star=icon('star'), url=e(tool['url'], quote=True), details=e(tool['details']), description=e(tool['description']), kind_label=KINDS[tool['kind']], label=label, arrow=icon('arrow'), notice=notice, references=references))
     categories = ''.join('<button type="button" class="category-button" data-category="%s">%s<span>%s</span><small>%i</small></button>' % (key, icon(glyph), name, sum(t['category'] == key for t in tools)) for key, (name, glyph) in CATEGORIES.items())
     quick = []
-    for slug, title, glyph in [('json-format', 'JSON 格式化', 'code'), ('regex', '正则测试', 'code'), ('timestamp', '时间戳转换', 'clock'), ('text-cmp', '文本比较', 'text'), ('cron-expression', 'Cron 表达式', 'clock'), ('bodh', '进制转换', 'swap')]:
-        tool = next(t for t in tools if '/%s/' % slug in t['url'])
-        quick.append('<a href="%s" target="_blank" rel="noopener noreferrer" data-open="%s">%s<span>%s</span>%s</a>' % (e(tool['url']), tool['id'], icon(glyph), title, icon('arrow')))
+    for tool_id, title, glyph in QUICK_LINKS:
+        tool = tools_by_id[tool_id]
+        quick.append('<a href="%s" target="_blank" rel="noopener noreferrer" data-open="%s">%s<span>%s</span>%s</a>' % (e(tool['url']), e(tool_id), icon(glyph), e(title), icon('arrow')))
     template = (ROOT / 'base/templates/home.html').read_text(encoding='utf-8')
     for key, value in {'cards': '\n'.join(cards), 'categories': categories, 'quick': ''.join(quick), 'count': str(len(tools))}.items():
         template = template.replace('{{' + key + '}}', value)

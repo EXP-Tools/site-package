@@ -763,5 +763,22 @@
     "details": "用于微信公众号写作和排版，实时预览 Markdown 文档，支持自定义主题色和 CSS、图片上传、草稿自动保存，以及文件导入和导出。",
     "kind": "repo",
     "artwork": "base/img/cards/67.webp"
+  },
+  {
+    "id": "68",
+    "name": "九〇后的精选影视",
+    "alias": "film-tv / 经典影视资源",
+    "category": "creative",
+    "url": "https://github.com/EXP-Res/film-tv",
+    "description": "按系列浏览经典电影、电视剧与动画，支持片名搜索。",
+    "details": "精选经典电影、电视剧与动画，按作品系列浏览，支持搜索电影和剧集。",
+    "kind": "repo",
+    "references": [
+      {
+        "name": "影视导航",
+        "url": "https://exp-res.github.io/film-tv/"
+      }
+    ],
+    "artwork": "base/img/cards/68.webp"
   }
 ]

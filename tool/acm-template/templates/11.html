@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>行列式计算 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#11">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="10.html" rel="prev"><span class="step-label">← 上一题</span><span><b>10</b> Ronberg算法计算积分</span></a>
+      <span class="page-number" aria-label="第 11 份，共 47 份">11 / 47</span>
+      <a class="page-step next" href="12.html" rel="next"><span class="step-label">→ 下一题</span><span><b>12</b> 求排列组合数</span></a>
+    </nav>
+          <article class="template" id="11" aria-labelledby="template-11">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">11</span><a href="../index.html#topic-math">数学问题</a></div>
+              <h1 id="template-11">行列式计算</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>result=js(int s[][],int n)</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>s[][]：</code> 行列式存储数组</p>
+    <p><code>n：</code> 行列式维数，递归用</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>行列式值</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>函数中常数N为行列式维度，需自行定义</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="行列式计算 源程序"><code><span class="kt">int</span><span class="w"> </span><span class="nf">js</span><span class="p">(</span><span class="n">s</span><span class="p">,</span><span class="n">n</span><span class="p">)</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">s</span><span class="p">[][</span><span class="n">N</span><span class="p">],</span><span class="n">n</span><span class="p">;</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">z</span><span class="p">,</span><span class="n">j</span><span class="p">,</span><span class="n">k</span><span class="p">,</span><span class="n">r</span><span class="p">,</span><span class="n">total</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="p">[</span><span class="n">N</span><span class="p">][</span><span class="n">N</span><span class="p">];</span><span class="cm">/*b[N][N]用于存放，在矩阵s[N][N]中元素s[0]的余子式*/</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">n</span><span class="o">&gt;</span><span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="k">for</span><span class="p">(</span><span class="n">z</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">z</span><span class="o">&lt;</span><span class="n">n</span><span class="p">;</span><span class="n">z</span><span class="o">++</span><span class="p">)</span>
+<span class="w">            </span><span class="p">{</span>
+<span class="w">            </span><span class="k">for</span><span class="p">(</span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">j</span><span class="o">&lt;</span><span class="n">n</span><span class="mi">-1</span><span class="p">;</span><span class="n">j</span><span class="o">++</span><span class="p">)</span>
+<span class="w">                 </span><span class="k">for</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">k</span><span class="o">&lt;</span><span class="n">n</span><span class="mi">-1</span><span class="p">;</span><span class="n">k</span><span class="o">++</span><span class="p">)</span>
+<span class="w">                        </span><span class="k">if</span><span class="p">(</span><span class="n">k</span><span class="o">&gt;=</span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="n">b</span><span class="p">[</span><span class="n">j</span><span class="p">][</span><span class="n">k</span><span class="p">]</span><span class="o">=</span><span class="n">s</span><span class="p">[</span><span class="n">j</span><span class="o">+</span><span class="mi">1</span><span class="p">][</span><span class="n">k</span><span class="o">+</span><span class="mi">1</span><span class="p">];</span><span class="w">  </span><span class="k">else</span><span class="w"> </span><span class="n">b</span><span class="p">[</span><span class="n">j</span><span class="p">][</span><span class="n">k</span><span class="p">]</span><span class="o">=</span><span class="n">s</span><span class="p">[</span><span class="n">j</span><span class="o">+</span><span class="mi">1</span><span class="p">][</span><span class="n">k</span><span class="p">];</span>
+<span class="w">            </span><span class="k">if</span><span class="p">(</span><span class="n">z</span><span class="o">%</span><span class="mi">2</span><span class="o">==</span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="n">r</span><span class="o">=</span><span class="n">s</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="n">z</span><span class="p">]</span><span class="o">*</span><span class="n">js</span><span class="p">(</span><span class="n">b</span><span class="p">,</span><span class="n">n</span><span class="mi">-1</span><span class="p">);</span><span class="w"> </span><span class="cm">/*递归调用*/</span>
+<span class="w">            </span><span class="k">else</span><span class="w"> </span><span class="n">r</span><span class="o">=</span><span class="p">(</span><span class="mi">-1</span><span class="p">)</span><span class="o">*</span><span class="n">s</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="n">z</span><span class="p">]</span><span class="o">*</span><span class="n">js</span><span class="p">(</span><span class="n">b</span><span class="p">,</span><span class="n">n</span><span class="mi">-1</span><span class="p">);</span>
+<span class="w">            </span><span class="n">total</span><span class="o">=</span><span class="n">total</span><span class="o">+</span><span class="n">r</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="p">(</span><span class="n">n</span><span class="o">==</span><span class="mi">2</span><span class="p">)</span>
+<span class="w">       </span><span class="n">total</span><span class="o">=</span><span class="n">s</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="o">*</span><span class="n">s</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">-</span><span class="n">s</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span><span class="o">*</span><span class="n">s</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">];</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">total</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

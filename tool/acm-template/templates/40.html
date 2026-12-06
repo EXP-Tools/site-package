@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>希尔排序 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#40">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="39.html" rel="prev"><span class="step-label">← 上一题</span><span><b>39</b> 快速排序</span></a>
+      <span class="page-number" aria-label="第 40 份，共 47 份">40 / 47</span>
+      <a class="page-step next" href="41.html" rel="next"><span class="step-label">→ 下一题</span><span><b>41</b> 选择排序</span></a>
+    </nav>
+          <article class="template" id="40" aria-labelledby="template-40">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">40</span><a href="../index.html#topic-sorting">排序/搜索</a></div>
+              <h1 id="template-40">希尔排序</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>shellsort(int a[],int n);</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>n：</code> 数组元素个数</p>
+    <p><code>a[]：</code> 待排序数组</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>null</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>输出升序序列</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="希尔排序 源程序"><code><span class="kt">void</span><span class="w"> </span><span class="nf">shellsort</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="p">[],</span><span class="kt">int</span><span class="w"> </span><span class="n">n</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="n">j</span><span class="p">,</span><span class="n">g</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">temp</span><span class="p">,</span><span class="n">k</span><span class="p">;</span>
+<span class="w">    </span><span class="n">g</span><span class="o">=</span><span class="n">n</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="n">g</span><span class="o">!=</span><span class="mi">0</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="k">for</span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="n">g</span><span class="o">+</span><span class="mi">1</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;=</span><span class="n">n</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">)</span>
+<span class="w">            </span><span class="p">{</span>
+<span class="w">            </span><span class="n">temp</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="w">            </span><span class="n">j</span><span class="o">=</span><span class="n">i</span><span class="o">-</span><span class="n">g</span><span class="p">;</span>
+<span class="w">            </span><span class="k">while</span><span class="p">(</span><span class="n">j</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">)</span>
+<span class="w">                </span><span class="p">{</span>
+<span class="w">                </span><span class="n">k</span><span class="o">=</span><span class="n">j</span><span class="o">+</span><span class="n">g</span><span class="p">;</span>
+<span class="w">                </span><span class="k">if</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="n">j</span><span class="p">]</span><span class="o">&lt;=</span><span class="n">a</span><span class="p">[</span><span class="n">k</span><span class="p">])</span>
+<span class="w">                    </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">                </span><span class="k">else</span>
+<span class="w">                    </span><span class="p">{</span>
+<span class="w">                    </span><span class="n">temp</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="n">j</span><span class="p">];</span><span class="n">a</span><span class="p">[</span><span class="n">j</span><span class="p">]</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="n">k</span><span class="p">];</span><span class="n">a</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">=</span><span class="n">temp</span><span class="p">;</span>
+<span class="w">                    </span><span class="p">}</span>
+<span class="w">                </span><span class="n">j</span><span class="o">=</span><span class="n">j</span><span class="o">-</span><span class="n">g</span><span class="p">;</span>
+<span class="w">                </span><span class="p">}</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="n">g</span><span class="o">=</span><span class="n">g</span><span class="o">/</span><span class="mi">2</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

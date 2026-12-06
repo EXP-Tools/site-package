@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>字符串替换 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#13">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="12.html" rel="prev"><span class="step-label">← 上一题</span><span><b>12</b> 求排列组合数</span></a>
+      <span class="page-number" aria-label="第 13 份，共 47 份">13 / 47</span>
+      <a class="page-step next" href="14.html" rel="next"><span class="step-label">→ 下一题</span><span><b>14</b> 字符串查找</span></a>
+    </nav>
+          <article class="template" id="13" aria-labelledby="template-13">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">13</span><a href="../index.html#topic-strings">字符串处理</a></div>
+              <h1 id="template-13">字符串替换</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>replace(char str[],char key[],char swap[]);</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>str[]：</code> 在此源字符串进行替换操作</p>
+    <p><code>key[]：</code> 被替换的字符串，不能为空串</p>
+    <p><code>swap[]：</code> 替换的字符串，可以为空串，为空串表示在源字符中删除key[]</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>null</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>默认str[]长度小于1000，如否，重新设定设定tmp大小</p>
+    <p>需要 string.h</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="字符串替换 源程序"><code><span class="kt">void</span><span class="w"> </span><span class="nf">replace</span><span class="p">(</span><span class="kt">char</span><span class="w"> </span><span class="n">str</span><span class="p">[],</span><span class="kt">char</span><span class="w"> </span><span class="n">key</span><span class="p">[],</span><span class="kt">char</span><span class="w"> </span><span class="n">swap</span><span class="p">[])</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">l1</span><span class="p">,</span><span class="n">l2</span><span class="p">,</span><span class="n">l3</span><span class="p">,</span><span class="n">i</span><span class="p">,</span><span class="n">j</span><span class="p">,</span><span class="n">flag</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">tmp</span><span class="p">[</span><span class="mi">1000</span><span class="p">];</span>
+<span class="w">    </span><span class="n">l1</span><span class="o">=</span><span class="n">strlen</span><span class="p">(</span><span class="n">str</span><span class="p">);</span>
+<span class="w">    </span><span class="n">l2</span><span class="o">=</span><span class="n">strlen</span><span class="p">(</span><span class="n">key</span><span class="p">);</span>
+<span class="w">    </span><span class="n">l3</span><span class="o">=</span><span class="n">strlen</span><span class="p">(</span><span class="n">swap</span><span class="p">);</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;=</span><span class="n">l1</span><span class="o">-</span><span class="n">l2</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="n">flag</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">j</span><span class="o">&lt;</span><span class="n">l2</span><span class="p">;</span><span class="n">j</span><span class="o">++</span><span class="p">)</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">str</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="n">j</span><span class="p">]</span><span class="o">!=</span><span class="n">key</span><span class="p">[</span><span class="n">j</span><span class="p">])</span><span class="w"> </span><span class="p">{</span><span class="n">flag</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="k">break</span><span class="p">;}</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">flag</span><span class="p">)</span>
+<span class="w">            </span><span class="p">{</span>
+<span class="w">            </span><span class="n">strcpy</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span><span class="n">str</span><span class="p">);</span>
+<span class="w">            </span><span class="n">strcpy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">tmp</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="n">swap</span><span class="p">);</span>
+<span class="w">            </span><span class="n">strcpy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">tmp</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="n">l3</span><span class="p">],</span><span class="o">&amp;</span><span class="n">str</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="n">l2</span><span class="p">]);</span>
+<span class="w">            </span><span class="n">strcpy</span><span class="p">(</span><span class="n">str</span><span class="p">,</span><span class="n">tmp</span><span class="p">);</span>
+<span class="w">            </span><span class="n">i</span><span class="o">+=</span><span class="n">l3</span><span class="mi">-1</span><span class="p">;</span>
+<span class="w">            </span><span class="n">l1</span><span class="o">=</span><span class="n">strlen</span><span class="p">(</span><span class="n">str</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

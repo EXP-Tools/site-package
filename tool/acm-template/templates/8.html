@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>组合序列 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#8">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="7.html" rel="prev"><span class="step-label">← 上一题</span><span><b>07</b> 最大公约数、最小公倍数</span></a>
+      <span class="page-number" aria-label="第 8 份，共 47 份">08 / 47</span>
+      <a class="page-step next" href="9.html" rel="next"><span class="step-label">→ 下一题</span><span><b>09</b> 快速傅立叶变换（FFT）</span></a>
+    </nav>
+          <article class="template" id="8" aria-labelledby="template-8">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">08</span><a href="../index.html#topic-math">数学问题</a></div>
+              <h1 id="template-8">组合序列</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>m_of_n(int m, int n1, int m1, int* a, int head)</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>m：</code> 组合数C的上参数</p>
+    <p><code>n1：</code> 组合数C的下参数</p>
+    <p><code>m1：</code> 组合数C的上参数，递归之用</p>
+    <p><code>*a：</code> 1～n的整数序列数组</p>
+    <p><code>head：</code> 头指针</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>null</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>*a需要自行产生</p>
+    <p>初始调用时，m=m1、head=0</p>
+    <p>调用例子：求C(m,n)序列：m_of_n(m,n,m,a,0);</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="组合序列 源程序"><code><span class="kt">void</span><span class="w"> </span><span class="nf">m_of_n</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">m</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">n1</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">m1</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="o">*</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">head</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="n">t</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">m1</span><span class="o">&lt;</span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">m1</span><span class="o">&gt;</span><span class="n">n1</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">m1</span><span class="o">==</span><span class="n">n1</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="k">for</span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">m</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="n">cout</span><span class="o">&lt;&lt;</span><span class="n">a</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">&lt;&lt;</span><span class="sc">&#39; &#39;</span><span class="p">;</span><span class="w"> </span><span class="c1">// 输出序列</span>
+<span class="w">        </span><span class="n">cout</span><span class="o">&lt;&lt;</span><span class="sc">&#39;\n&#39;</span><span class="p">;</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="n">m_of_n</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="n">n1</span><span class="mi">-1</span><span class="p">,</span><span class="n">m1</span><span class="p">,</span><span class="n">a</span><span class="p">,</span><span class="n">head</span><span class="p">);</span><span class="w"> </span><span class="c1">// 递归调用</span>
+<span class="w">    </span><span class="n">t</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="n">head</span><span class="p">];</span><span class="n">a</span><span class="p">[</span><span class="n">head</span><span class="p">]</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="n">n1</span><span class="mi">-1</span><span class="o">+</span><span class="n">head</span><span class="p">];</span><span class="n">a</span><span class="p">[</span><span class="n">n1</span><span class="mi">-1</span><span class="o">+</span><span class="n">head</span><span class="p">]</span><span class="o">=</span><span class="n">t</span><span class="p">;</span>
+<span class="w">    </span><span class="n">m_of_n</span><span class="p">(</span><span class="n">m</span><span class="p">,</span><span class="n">n1</span><span class="mi">-1</span><span class="p">,</span><span class="n">m1</span><span class="mi">-1</span><span class="p">,</span><span class="n">a</span><span class="p">,</span><span class="n">head</span><span class="o">+</span><span class="mi">1</span><span class="p">);</span><span class="w"> </span><span class="c1">// 再次递归调用</span>
+<span class="w">    </span><span class="n">t</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="n">head</span><span class="p">];</span><span class="n">a</span><span class="p">[</span><span class="n">head</span><span class="p">]</span><span class="o">=</span><span class="n">a</span><span class="p">[</span><span class="n">n1</span><span class="mi">-1</span><span class="o">+</span><span class="n">head</span><span class="p">];</span><span class="n">a</span><span class="p">[</span><span class="n">n1</span><span class="mi">-1</span><span class="o">+</span><span class="n">head</span><span class="p">]</span><span class="o">=</span><span class="n">t</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

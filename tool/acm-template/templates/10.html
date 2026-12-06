@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>Ronberg算法计算积分 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#10">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="9.html" rel="prev"><span class="step-label">← 上一题</span><span><b>09</b> 快速傅立叶变换（FFT）</span></a>
+      <span class="page-number" aria-label="第 10 份，共 47 份">10 / 47</span>
+      <a class="page-step next" href="11.html" rel="next"><span class="step-label">→ 下一题</span><span><b>11</b> 行列式计算</span></a>
+    </nav>
+          <article class="template" id="10" aria-labelledby="template-10">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">10</span><a href="../index.html#topic-math">数学问题</a></div>
+              <h1 id="template-10">Ronberg算法计算积分</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>result=integral(double a,double b);</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>a：</code> 积分上限</p>
+    <p><code>b：</code> 积分下限</p>
+    <p><code>function f：</code> 积分函数</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>f在（a,b）之间的积分值</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>function f(x)需要自行修改，程序中用的是sina(x)/x</p>
+    <p>需要 math.h</p>
+    <p>默认精度要求是1e-5</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="Ronberg算法计算积分 源程序"><code><span class="kt">double</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">/</span><span class="n">x</span><span class="p">;</span><span class="w"> </span><span class="c1">//在这里插入被积函数</span>
+<span class="p">}</span>
+
+<span class="kt">double</span><span class="w"> </span><span class="nf">integral</span><span class="p">(</span><span class="kt">double</span><span class="w"> </span><span class="n">a</span><span class="p">,</span><span class="kt">double</span><span class="w"> </span><span class="n">b</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">h</span><span class="o">=</span><span class="n">b</span><span class="o">-</span><span class="n">a</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">t1</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="o">+</span><span class="n">f</span><span class="p">(</span><span class="n">b</span><span class="p">))</span><span class="o">*</span><span class="n">h</span><span class="o">/</span><span class="mf">2.0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">k</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">r1</span><span class="p">,</span><span class="n">r2</span><span class="p">,</span><span class="n">s1</span><span class="p">,</span><span class="n">s2</span><span class="p">,</span><span class="n">c1</span><span class="p">,</span><span class="n">c2</span><span class="p">,</span><span class="n">t2</span><span class="p">;</span>
+<span class="nl">loop</span><span class="p">:</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">s</span><span class="o">=</span><span class="mf">0.0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="o">=</span><span class="n">a</span><span class="o">+</span><span class="n">h</span><span class="o">/</span><span class="mf">2.0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="n">x</span><span class="o">&lt;</span><span class="n">b</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">        </span><span class="n">s</span><span class="o">+=</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
+<span class="w">        </span><span class="n">x</span><span class="o">+=</span><span class="n">h</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="n">t2</span><span class="o">=</span><span class="p">(</span><span class="n">t1</span><span class="o">+</span><span class="n">h</span><span class="o">*</span><span class="n">s</span><span class="p">)</span><span class="o">/</span><span class="mf">2.0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">s2</span><span class="o">=</span><span class="n">t2</span><span class="o">+</span><span class="p">(</span><span class="n">t2</span><span class="o">-</span><span class="n">t1</span><span class="p">)</span><span class="o">/</span><span class="mf">3.0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">k</span><span class="o">==</span><span class="mi">1</span><span class="p">)</span>
+<span class="w">      </span><span class="p">{</span>
+<span class="w">        </span><span class="n">k</span><span class="o">++</span><span class="p">;</span><span class="n">h</span><span class="o">/=</span><span class="mf">2.0</span><span class="p">;</span><span class="n">t1</span><span class="o">=</span><span class="n">t2</span><span class="p">;</span><span class="n">s1</span><span class="o">=</span><span class="n">s2</span><span class="p">;</span>
+<span class="w">        </span><span class="k">goto</span><span class="w"> </span><span class="n">loop</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="n">c2</span><span class="o">=</span><span class="n">s2</span><span class="o">+</span><span class="p">(</span><span class="n">s2</span><span class="o">-</span><span class="n">s1</span><span class="p">)</span><span class="o">/</span><span class="mf">15.0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">k</span><span class="o">==</span><span class="mi">2</span><span class="p">){</span>
+<span class="w">        </span><span class="n">c1</span><span class="o">=</span><span class="n">c2</span><span class="p">;</span><span class="n">k</span><span class="o">++</span><span class="p">;</span><span class="n">h</span><span class="o">/=</span><span class="mf">2.0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">t1</span><span class="o">=</span><span class="n">t2</span><span class="p">;</span><span class="n">s1</span><span class="o">=</span><span class="n">s2</span><span class="p">;</span>
+<span class="w">        </span><span class="k">goto</span><span class="w"> </span><span class="n">loop</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="n">r2</span><span class="o">=</span><span class="n">c2</span><span class="o">+</span><span class="p">(</span><span class="n">c2</span><span class="o">-</span><span class="n">c1</span><span class="p">)</span><span class="o">/</span><span class="mf">63.0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">k</span><span class="o">==</span><span class="mi">3</span><span class="p">){</span>
+<span class="w">        </span><span class="n">r1</span><span class="o">=</span><span class="n">r2</span><span class="p">;</span><span class="w"> </span><span class="n">c1</span><span class="o">=</span><span class="n">c2</span><span class="p">;</span><span class="n">k</span><span class="o">++</span><span class="p">;</span>
+<span class="w">        </span><span class="n">h</span><span class="o">/=</span><span class="mf">2.0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">t1</span><span class="o">=</span><span class="n">t2</span><span class="p">;</span><span class="n">s1</span><span class="o">=</span><span class="n">s2</span><span class="p">;</span>
+<span class="w">        </span><span class="k">goto</span><span class="w"> </span><span class="n">loop</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="n">fabs</span><span class="p">(</span><span class="mi">1</span><span class="o">-</span><span class="n">r1</span><span class="o">/</span><span class="n">r2</span><span class="p">)</span><span class="o">&gt;</span><span class="mf">1e-5</span><span class="p">){</span>
+<span class="w">        </span><span class="n">r1</span><span class="o">=</span><span class="n">r2</span><span class="p">;</span><span class="n">c1</span><span class="o">=</span><span class="n">c2</span><span class="p">;</span><span class="n">k</span><span class="o">++</span><span class="p">;</span>
+<span class="w">        </span><span class="n">h</span><span class="o">/=</span><span class="mf">2.0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">t1</span><span class="o">=</span><span class="n">t2</span><span class="p">;</span><span class="n">s1</span><span class="o">=</span><span class="n">s2</span><span class="p">;</span>
+<span class="w">        </span><span class="k">goto</span><span class="w"> </span><span class="n">loop</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">r2</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

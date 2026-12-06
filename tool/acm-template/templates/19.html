@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>两点距离（2D、3D） · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#19">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="18.html" rel="prev"><span class="step-label">← 上一题</span><span><b>18</b> 两矢量间角度</span></a>
+      <span class="page-number" aria-label="第 19 份，共 47 份">19 / 47</span>
+      <a class="page-step next" href="20.html" rel="next"><span class="step-label">→ 下一题</span><span><b>20</b> 射向法判断点是否在多边形内部</span></a>
+    </nav>
+          <article class="template" id="19" aria-labelledby="template-19">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">19</span><a href="../index.html#topic-geometry">计算几何</a></div>
+              <h1 id="template-19">两点距离（2D、3D）</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>result=distance_2d(float x1,float x2,float y1,float y2);</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>x/y/z1～2：</code> 各点的x、y、z坐标</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>两点之间的距离</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>需要 math.h</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="两点距离（2D、3D） 源程序"><code><span class="kt">float</span><span class="w"> </span><span class="nf">distance_2d</span><span class="p">(</span><span class="kt">float</span><span class="w"> </span><span class="n">x1</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">x2</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">y1</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">y2</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="p">(</span><span class="n">sqrt</span><span class="p">((</span><span class="n">x1</span><span class="o">-</span><span class="n">x2</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="n">x1</span><span class="o">-</span><span class="n">x2</span><span class="p">)</span><span class="o">+</span><span class="p">(</span><span class="n">y1</span><span class="o">-</span><span class="n">y2</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="n">y1</span><span class="o">-</span><span class="n">y2</span><span class="p">)));</span>
+<span class="p">}</span>
+
+
+<span class="kt">float</span><span class="w"> </span><span class="nf">distance_3d</span><span class="p">(</span><span class="kt">float</span><span class="w"> </span><span class="n">x1</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">x2</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">y1</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">y2</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">z1</span><span class="p">,</span><span class="kt">float</span><span class="w"> </span><span class="n">z2</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="p">(</span><span class="n">sqrt</span><span class="p">((</span><span class="n">x1</span><span class="o">-</span><span class="n">x2</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="n">x1</span><span class="o">-</span><span class="n">x2</span><span class="p">)</span><span class="o">+</span><span class="p">(</span><span class="n">y1</span><span class="o">-</span><span class="n">y2</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="n">y1</span><span class="o">-</span><span class="n">y2</span><span class="p">)</span><span class="o">+</span><span class="p">(</span><span class="n">z1</span><span class="o">-</span><span class="n">z2</span><span class="p">)</span><span class="o">*</span><span class="p">(</span><span class="n">z1</span><span class="o">-</span><span class="n">z2</span><span class="p">)));</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>

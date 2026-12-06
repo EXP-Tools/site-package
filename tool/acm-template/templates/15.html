@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="EXP: www.exp-blog.com">
+  <meta name="theme-color" content="#111d2e">
+  <title>字符串截取 · ACM 常用算法模板</title>
+  <link rel="icon" href="../../../base/img/toolbox.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#15">跳到模板内容</a>
+  <header class="contest-header">
+    <div class="shell header-inner">
+      <a class="home-link" href="../index.html#directory"><span aria-hidden="true">←</span> 题单目录</a>
+      <a class="source-link" href="https://exp-blog.com/algorithm/acm-chang-yong-suan-fa-mo-ban/" target="_blank" rel="noopener noreferrer">原始博文 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell template-workspace">
+    <nav class="template-pager" aria-label="切换模板">
+      <a class="page-step prev" href="14.html" rel="prev"><span class="step-label">← 上一题</span><span><b>14</b> 字符串查找</span></a>
+      <span class="page-number" aria-label="第 15 份，共 47 份">15 / 47</span>
+      <a class="page-step next" href="16.html" rel="next"><span class="step-label">→ 下一题</span><span><b>16</b> 叉乘法求任意多边形面积</span></a>
+    </nav>
+          <article class="template" id="15" aria-labelledby="template-15">
+            <header class="template-header">
+              <div class="template-topic"><span class="problem-id">15</span><a href="../index.html#topic-strings">字符串处理</a></div>
+              <h1 id="template-15">字符串截取</h1>
+            </header>
+            <div class="template-body">
+<dl class="template-notes">
+  <div class="note"><dt>语法</dt><dd>
+    <p><code>mid(char str[],int start,int len,char strback[])</code></p>
+  </dd></div>
+  <div class="note"><dt>参数</dt><dd>
+    <p><code>str[]：</code> 操作的目标字符串</p>
+    <p><code>start：</code> 从第start个字符串开始，截取长度为len的字符</p>
+    <p><code>len：</code> 从第start个字符串开始，截取长度为len的字符</p>
+    <p><code>strback[]：</code> 截取的到的字符</p>
+  </dd></div>
+  <div class="note"><dt>返回值</dt><dd>
+    <p>0：超出字符串长度，截取失败；1：截取成功</p>
+  </dd></div>
+  <div class="note"><dt>注意</dt><dd>
+    <p>需要 string.h</p>
+  </dd></div>
+</dl>
+              <figure class="code-panel">
+                <figcaption><span>源程序</span><span>C / C++</span></figcaption>
+                <pre tabindex="0" aria-label="字符串截取 源程序"><code><span class="kt">int</span><span class="w"> </span><span class="nf">mid</span><span class="p">(</span><span class="kt">char</span><span class="w"> </span><span class="n">str</span><span class="p">[],</span><span class="kt">int</span><span class="w"> </span><span class="n">start</span><span class="p">,</span><span class="kt">int</span><span class="w"> </span><span class="n">len</span><span class="p">,</span><span class="kt">char</span><span class="w"> </span><span class="n">strback</span><span class="p">[])</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">l</span><span class="p">,</span><span class="n">i</span><span class="p">,</span><span class="n">k</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">l</span><span class="o">=</span><span class="n">strlen</span><span class="p">(</span><span class="n">str</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">start</span><span class="o">+</span><span class="n">len</span><span class="o">&gt;</span><span class="n">l</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="n">start</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">start</span><span class="o">+</span><span class="n">len</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">)</span>
+<span class="w">        </span><span class="n">strback</span><span class="p">[</span><span class="n">k</span><span class="o">++</span><span class="p">]</span><span class="o">=</span><span class="n">str</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="w">    </span><span class="n">strback</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">=</span><span class="sc">&#39;\0&#39;</span><span class="p">;</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre>
+              </figure>
+            </div>
+          </article>
+  </main>
+  <footer class="shell footer"><a href="#top">回到顶部 ↑</a><a href="../../../index.html">返回工具箱</a></footer>
+</body>
+</html>
