@@ -2,6 +2,7 @@
 import html
 import json
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {
@@ -26,18 +27,22 @@ def build():
     for position, tool in enumerate(tools):
         if not tool['url'].startswith(('https://', 'http://')):
             assert (ROOT / tool['url']).is_file(), tool['url']
-        label, glyph = CATEGORIES[tool['category']]
+        label, _ = CATEGORIES[tool['category']]
+        artwork_style = ''
+        if artwork_path := tool.get('artwork'):
+            assert (ROOT / artwork_path).is_file(), artwork_path
+            artwork_style = ' style="background-image: linear-gradient(var(--card-tint), var(--card-tint)), url(\'%s\')"' % quote(artwork_path)
         notice = ('<span class="compatibility" title="%s">兼容性提示</span>' % e(tool['compatibility'])) if tool.get('compatibility') else ''
         references = ''.join('<a class="reference" href="%s" target="_blank" rel="noopener noreferrer">%s ↗</a>' % (e(ref['url']), e(ref['name'])) for ref in tool.get('references', []))
         search = ' '.join([tool['name'], tool['alias'], tool['details'], label])
-        cards.append('''<article class="tool-card" data-id="{id}" data-order="{order}" data-category="{category}" data-kind="{kind}" data-name="{name}" data-search="{search}">
+        cards.append('''<article class="tool-card" data-id="{id}" data-order="{order}" data-category="{category}" data-kind="{kind}" data-name="{name}" data-search="{search}"{artwork_style}>
   <button class="favorite-button" type="button" data-favorite="{id}" aria-label="收藏 {name}" aria-pressed="false">{star}</button>
   <a class="card-link" href="{url}" target="_blank" rel="noopener noreferrer" data-open="{id}">
-    <span class="tool-icon category-{category}">{icon}</span><h3>{name}</h3>
-    <p title="{details}">{description}</p>
-    <span class="card-bottom"><span class="kind-label">{kind_label}</span><span class="category-label">{label}</span>{arrow}</span>
+    <span class="kind-label">{kind_label}</span>
+    <div class="card-copy"><h3>{name}</h3><p title="{details}">{description}</p></div>
+    <span class="card-bottom"><span class="category-label">{label}</span>{arrow}</span>
   </a><div class="card-notes">{notice}{references}</div>
-</article>'''.format(id=e(tool['id']), order=position, category=tool['category'], kind=tool['kind'], name=e(tool['name']), search=e(search, quote=True), star=icon('star'), url=e(tool['url'], quote=True), icon=icon(glyph), details=e(tool['details']), description=e(tool['description']), kind_label=KINDS[tool['kind']], label=label, arrow=icon('arrow'), notice=notice, references=references))
+</article>'''.format(id=e(tool['id']), order=position, category=tool['category'], kind=tool['kind'], name=e(tool['name']), search=e(search, quote=True), artwork_style=artwork_style, star=icon('star'), url=e(tool['url'], quote=True), details=e(tool['details']), description=e(tool['description']), kind_label=KINDS[tool['kind']], label=label, arrow=icon('arrow'), notice=notice, references=references))
     categories = ''.join('<button type="button" class="category-button" data-category="%s">%s<span>%s</span><small>%i</small></button>' % (key, icon(glyph), name, sum(t['category'] == key for t in tools)) for key, (name, glyph) in CATEGORIES.items())
     quick = []
     for slug, title, glyph in [('json-format', 'JSON 格式化', 'code'), ('regex', '正则测试', 'code'), ('timestamp', '时间戳转换', 'clock'), ('text-cmp', '文本比较', 'text'), ('cron-expression', 'Cron 表达式', 'clock'), ('bodh', '进制转换', 'swap')]:

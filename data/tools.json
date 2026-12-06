@@ -7,7 +7,8 @@
     "url": "https://exp-tools.github.io/threat-broadcast/",
     "description": "从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅",
     "details": "从公开的威胁情报来源爬取并整合最新 CVE 信息，支持订阅",
-    "kind": "service"
+    "kind": "service",
+    "artwork": "base/img/cards/1.webp"
   },
   {
     "id": "2",
@@ -17,7 +18,8 @@
     "url": "https://exp-tools.github.io/steam-discount/",
     "description": "查看 Steam 特惠、已记录史低、免费领取、玩家测评与在线热度。",
     "details": "查看 Steam 特惠、已记录史低、免费领取、玩家测评与在线热度。",
-    "kind": "service"
+    "kind": "service",
+    "artwork": "base/img/cards/2.webp"
   },
   {
     "id": "3",
@@ -27,7 +29,8 @@
     "url": "https://github.com/lyy289065406/onekey-ubuntu",
     "description": "提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohm…",
     "details": "提供 ubuntu 裸机一键初始化环境的脚本，包括安装基础软件、设置虚拟内存、时区、中文语言环境、ssh 免密登录、打开 cron 日志、安装 ohmyzsh 等",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/3.webp"
   },
   {
     "id": "4",
@@ -37,7 +40,8 @@
     "url": "tool/json-viewer/index.html",
     "description": "在线格式化、压缩、转义 JSON脚本",
     "details": "在线格式化、压缩、转义 JSON脚本",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/4.webp"
   },
   {
     "id": "5",
@@ -47,7 +51,8 @@
     "url": "tool/json-format/index.html",
     "description": "在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本",
     "details": "在线格式化、压缩JSON脚本，支持把JSON转换为XML脚本",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/5.webp"
   },
   {
     "id": "6",
@@ -57,7 +62,8 @@
     "url": "tool/js-format/index.html",
     "description": "在线格式化、美化、压缩/加密、解压/解密 Javascript脚本",
     "details": "在线格式化、美化、压缩/加密、解压/解密 Javascript脚本",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/6.webp"
   },
   {
     "id": "7",
@@ -67,7 +73,8 @@
     "url": "tool/css-format/index.html",
     "description": "在线格式化、美化、压缩CSS脚本",
     "details": "在线格式化、美化、压缩CSS脚本",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/7.webp"
   },
   {
     "id": "8",
@@ -77,7 +84,8 @@
     "url": "tool/html-format/index.html",
     "description": "在线格式化、美化杂乱的HTML脚本，便于查看编辑",
     "details": "在线格式化、美化杂乱的HTML脚本，便于查看编辑",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/8.webp"
   },
   {
     "id": "9",
@@ -87,7 +95,8 @@
     "url": "tool/word-format/index.html",
     "description": "在线统计Word文本字数、排版成Word格式",
     "details": "在线统计Word文本字数、排版成Word格式",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/9.webp"
   },
   {
     "id": "10",
@@ -97,7 +106,8 @@
     "url": "tool/cron-expression/index.html",
     "description": "可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成",
     "details": "可以在线生成任务调度器（如Quartz）的Cron表达式, 实现对Cron表达式的可视化双向解析和生成",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/10.webp"
   },
   {
     "id": "11",
@@ -107,7 +117,8 @@
     "url": "tool/full-half-width-converter/index.html",
     "description": "在线全角半角转换工具，很方便的将全角字符和半角字符相互切换",
     "details": "在线全角半角转换工具，很方便的将全角字符和半角字符相互切换",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/11.webp"
   },
   {
     "id": "12",
@@ -117,7 +128,8 @@
     "url": "tool/text-cmp/index.html",
     "description": "参考UE的文本比较器，可实时高亮标记两个文本之间的差异",
     "details": "参考UE的文本比较器，可实时高亮标记两个文本之间的差异",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/12.webp"
   },
   {
     "id": "13",
@@ -127,7 +139,8 @@
     "url": "tool/line-text/index.html",
     "description": "此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 换行符\\n 对输入的内容进行一次换行操作。利用此工具在 源代码注释 或…",
     "details": "此工具可以生成由字符组成的线条字。目前只支持字母和数字的转换，另外，可以使用 换行符\\n 对输入的内容进行一次换行操作。利用此工具在 源代码注释 或 控制台打印 里加上线条字，会显得很cool",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/13.webp"
   },
   {
     "id": "14",
@@ -137,7 +150,8 @@
     "url": "tool/regex/index.html",
     "description": "支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板",
     "details": "支持正则表达式的在线匹配/替换，并提供常用正则表达式的模板",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/14.webp"
   },
   {
     "id": "15",
@@ -147,7 +161,8 @@
     "url": "tool/bodh/index.html",
     "description": "支持在2~36进制之间进行任意转换，支持浮点数",
     "details": "支持在2~36进制之间进行任意转换，支持浮点数",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/15.webp"
   },
   {
     "id": "16",
@@ -157,7 +172,8 @@
     "url": "tool/html-unicode/index.html",
     "description": "有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE…",
     "details": "有时HTML在存储时只能使用ISO-8859-1编码，但又要显示中文、表情等非ASCII的特殊字符。 此时可以使用此工具把这类字符转码成UNICODE，浏览器在呈现时会显示为原本字符",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/16.webp"
   },
   {
     "id": "17",
@@ -167,7 +183,8 @@
     "url": "tool/amazing-resume/index.html",
     "description": "通过JavaScript绘制的创意动画简历",
     "details": "通过JavaScript绘制的创意动画简历",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/17.webp"
   },
   {
     "id": "18",
@@ -183,7 +200,8 @@
         "name": "冷熊简历",
         "url": "http://cv.ftqq.com/"
       }
-    ]
+    ],
+    "artwork": "base/img/cards/18.webp"
   },
   {
     "id": "19",
@@ -200,7 +218,8 @@
         "url": "http://www.tuling123.com/"
       }
     ],
-    "compatibility": "原工具暂不兼容 HTTPS 页面"
+    "compatibility": "原工具暂不兼容 HTTPS 页面",
+    "artwork": "base/img/cards/19.webp"
   },
   {
     "id": "20",
@@ -210,7 +229,8 @@
     "url": "error.html",
     "description": "模仿 Windows8/10 绘制的系统崩溃自检画面",
     "details": "模仿 Windows8/10 绘制的系统崩溃自检画面",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/20.webp"
   },
   {
     "id": "21",
@@ -220,7 +240,8 @@
     "url": "tool/element-navigator/index.html",
     "description": "利用元素周期表制作的炫酷导航页",
     "details": "利用元素周期表制作的炫酷导航页",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/21.webp"
   },
   {
     "id": "22",
@@ -236,7 +257,8 @@
         "name": "YoungxjTools",
         "url": "http://tools.yum6.cn"
       }
-    ]
+    ],
+    "artwork": "base/img/cards/22.webp"
   },
   {
     "id": "23",
@@ -247,7 +269,8 @@
     "description": "暂不兼容本地和HTTPS页面 当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场",
     "details": "暂不兼容本地和HTTPS页面 当身边总有伸手党总是拿你当百度使时，是不是很烦呢？ 此网页专治各种伸手党。纯属娱乐，不代表百度公司立场",
     "kind": "online",
-    "compatibility": "原工具暂不兼容 HTTPS 页面"
+    "compatibility": "原工具暂不兼容 HTTPS 页面",
+    "artwork": "base/img/cards/23.webp"
   },
   {
     "id": "24",
@@ -257,7 +280,8 @@
     "url": "tool/acm-template/index.html",
     "description": "ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等",
     "details": "ACM小组内部预定函数，包含：数学问题、字符串处理、计算几何、数论、图论、排序/搜索、数据结构等",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/24.webp"
   },
   {
     "id": "25",
@@ -268,7 +292,8 @@
     "description": "暂不兼容HTTPS页面 在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图",
     "details": "暂不兼容HTTPS页面 在同一个页面同时显示4种设备（台式PC、笔记本PC、平板Pad、手机Phone）的网页预览缩略图",
     "kind": "online",
-    "compatibility": "原工具暂不兼容 HTTPS 页面"
+    "compatibility": "原工具暂不兼容 HTTPS 页面",
+    "artwork": "base/img/cards/25.webp"
   },
   {
     "id": "26",
@@ -278,7 +303,8 @@
     "url": "tool/calculator/index.html",
     "description": "就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式",
     "details": "就是一个简单的计算器， 唯一的特色可能就是支持白天模式和夜间模式",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/26.webp"
   },
   {
     "id": "27",
@@ -288,7 +314,8 @@
     "url": "tool/weight-scaler/index.html",
     "description": "可实现在线换算 吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ou…",
     "details": "可实现在线换算 吨(Tonne)、公斤(Kilogram)、克(Gram)、毫克(Milligram)、市斤、担、两、钱、磅(Pound)、盎司(Ounce)、英钱(PennyWeight)、格令(Grain)、长吨(British long ton)、短吨(US short ton)、英担(British long hundredweight)、美担(US short hundredweight)、英石(Stone)、打兰(Dram)",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/27.webp"
   },
   {
     "id": "28",
@@ -298,7 +325,8 @@
     "url": "tool/length-scaler/index.html",
     "description": "可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英…",
     "details": "可实现在线换算 公里(km)、米(m)、分米(dm)、厘米(cm)、里、丈、尺、寸、分、厘、海里(nmi)、英寻、英里、弗隆(fur)、码(yd)、英尺(ft)、英寸(in)、毫米(mm)、微米(um)",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/28.webp"
   },
   {
     "id": "29",
@@ -308,7 +336,8 @@
     "url": "tool/relationship/index.html",
     "description": "由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。 此工具只需简单地输入你和亲戚之间的关系…",
     "details": "由于工作生活节奏不同，如今很多关系稍疏远的亲戚之间来往并不多，往往会搞不清楚哪位亲戚应该喊什么称呼，很是尴尬。 此工具只需简单地输入你和亲戚之间的关系，即可算出你与对方之间的相互称谓",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/29.webp"
   },
   {
     "id": "30",
@@ -318,7 +347,8 @@
     "url": "tool/pinyin-convertor/to-chinese.html",
     "description": "通过JS实现的页面拼音输入法，需要加载1M的词库文件",
     "details": "通过JS实现的页面拼音输入法，需要加载1M的词库文件",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/30.webp"
   },
   {
     "id": "31",
@@ -328,7 +358,8 @@
     "url": "tool/pinyin-convertor/to-pinyin.html",
     "description": "可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成…",
     "details": "可把多音字转换成拼音，但需要加载1M的词库文件，所以不太适合web环境，且由于没有使用分词所以效果也不一定非常好。非要识别多音字的话，推荐在服务端完成（借助一些分词工具效果会更好），然后做成接口给前端调用",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/31.webp"
   },
   {
     "id": "32",
@@ -344,7 +375,8 @@
         "name": "百度语音",
         "url": "https://tts.baidu.com/text2audio"
       }
-    ]
+    ],
+    "artwork": "base/img/cards/32.webp"
   },
   {
     "id": "33",
@@ -354,7 +386,8 @@
     "url": "tool/jsfuck/index.html",
     "description": "此工具可以把你的Javascript代码转化成只有6个字符 []()!+ 的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可…",
     "details": "此工具可以把你的Javascript代码转化成只有6个字符 []()!+ 的代码，并且完全可以正常执行。转换之后的Javascript代码非常难读，可以作为一些简单的保密措施，但是一般会增加文件大小，不建议在大部分位置采用",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/33.webp"
   },
   {
     "id": "34",
@@ -364,7 +397,8 @@
     "url": "tool/timestamp/index.html",
     "description": "北京时间与时间戳之间的相互转换",
     "details": "北京时间与时间戳之间的相互转换",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/34.webp"
   },
   {
     "id": "35",
@@ -374,7 +408,8 @@
     "url": "tool/morse/index.html",
     "description": "支持中文字符的摩斯密码转换器，并提供电报机播报音支持",
     "details": "支持中文字符的摩斯密码转换器，并提供电报机播报音支持",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/35.webp"
   },
   {
     "id": "36",
@@ -384,7 +419,8 @@
     "url": "tool/e-analyser/index.html",
     "description": "易语言代码在线解析、语法高亮",
     "details": "易语言代码在线解析、语法高亮",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/36.webp"
   },
   {
     "id": "37",
@@ -394,7 +430,8 @@
     "url": "https://github.com/lyy289065406/hexo-matery-template",
     "description": "docker 一键部署 Hexo 博客 ：matery 主题",
     "details": "docker 一键部署 Hexo 博客 ：matery 主题",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/37.webp"
   },
   {
     "id": "38",
@@ -404,7 +441,9 @@
     "url": "https://github.com/EXP-Tools/trojan-docker",
     "description": "用 Docker Compose 部署海伦 Trojan 代理，支持 IPv4、IPv6 和 Web 管理面板。",
     "details": "用 Docker Compose 部署海伦 Trojan 代理，支持域名、公网 IPv4 和 IPv6。通过 Web 管理面板管理代理用户、会话和证书，并查看流量。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/38.webp",
+    "artwork_source": "https://github.com/EXP-Tools/trojan-docker/blob/master/nginx/login/diary.webp"
   },
   {
     "id": "39",
@@ -414,7 +453,8 @@
     "url": "https://github.com/Visuals-AI/chatgpt-docker",
     "description": "docker 一键部署 ChatGPT 服务端",
     "details": "docker 一键部署 ChatGPT 服务端",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/39.webp"
   },
   {
     "id": "40",
@@ -424,7 +464,8 @@
     "url": "https://github.com/lyy289065406/bitwarden-docker",
     "description": "docker 一键部署密码管理工具",
     "details": "docker 一键部署密码管理工具",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/40.webp"
   },
   {
     "id": "41",
@@ -434,7 +475,8 @@
     "url": "https://github.com/lyy289065406/vscode-web-docker",
     "description": "docker 一键部署 vscode-web ：使用浏览器远程开发",
     "details": "docker 一键部署 vscode-web ：使用浏览器远程开发",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/41.webp"
   },
   {
     "id": "42",
@@ -444,7 +486,8 @@
     "url": "https://github.com/lyy289065406/kali-docker",
     "description": "docker 一键部署 kali 渗透测试环境",
     "details": "docker 一键部署 kali 渗透测试环境",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/42.webp"
   },
   {
     "id": "43",
@@ -454,7 +497,8 @@
     "url": "https://github.com/lyy289065406/linux-os-docker",
     "description": "docker 一键部署 linux 纯净系统集",
     "details": "docker 一键部署 linux 纯净系统集",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/43.webp"
   },
   {
     "id": "44",
@@ -464,7 +508,8 @@
     "url": "https://github.com/lyy289065406/jellyfin-docker",
     "description": "docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支…",
     "details": "docker 一键部署 jellyfin 在线媒体库（一个非常 Cool 的媒体播放器，支持在线观看电影、音乐、图片、书籍、TV、MV 等多种格式，支持内网穿透，支持电视投屏！）",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/44.webp"
   },
   {
     "id": "45",
@@ -474,7 +519,8 @@
     "url": "https://github.com/lyy289065406/calibre-docker",
     "description": "docker 一键部署 calibre 在线书库",
     "details": "docker 一键部署 calibre 在线书库",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/45.webp"
   },
   {
     "id": "46",
@@ -484,7 +530,8 @@
     "url": "https://github.com/lyy289065406/mstream-docker",
     "description": "docker 一键部署 mStream 私人云音乐",
     "details": "docker 一键部署 mStream 私人云音乐",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/46.webp"
   },
   {
     "id": "47",
@@ -494,7 +541,8 @@
     "url": "https://github.com/lyy289065406/seafile-docker",
     "description": "docker 一键部署 seafile 私人云盘",
     "details": "docker 一键部署 seafile 私人云盘",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/47.webp"
   },
   {
     "id": "48",
@@ -504,7 +552,8 @@
     "url": "https://github.com/lyy289065406/qBitTorrent-docker",
     "description": "docker 一键部署 VPS-BT 离线下载",
     "details": "docker 一键部署 VPS-BT 离线下载",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/48.webp"
   },
   {
     "id": "49",
@@ -514,7 +563,8 @@
     "url": "https://github.com/lyy289065406/gitbook-server-docker",
     "description": "docker 一键部署 GitBook 服务器",
     "details": "docker 一键部署 GitBook 服务器",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/49.webp"
   },
   {
     "id": "50",
@@ -524,7 +574,8 @@
     "url": "https://github.com/lyy289065406/jira-docker",
     "description": "JIRA 项目的 Docker 部署方案。",
     "details": "JIRA 项目的 Docker 部署方案。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/50.webp"
   },
   {
     "id": "51",
@@ -534,7 +585,8 @@
     "url": "https://github.com/lyy289065406/gitlab-docker",
     "description": "GitLab 项目的 Docker 部署方案。",
     "details": "GitLab 项目的 Docker 部署方案。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/51.webp"
   },
   {
     "id": "52",
@@ -544,7 +596,8 @@
     "url": "https://github.com/lyy289065406/nexus-docker",
     "description": "docker 一键部署 nexus 仓库",
     "details": "docker 一键部署 nexus 仓库",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/52.webp"
   },
   {
     "id": "53",
@@ -554,7 +607,8 @@
     "url": "https://github.com/lyy289065406/bk-cmdb-docker",
     "description": "docker 一键部署 蓝鲸 CMDB",
     "details": "docker 一键部署 蓝鲸 CMDB",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/53.webp"
   },
   {
     "id": "54",
@@ -564,7 +618,8 @@
     "url": "https://github.com/lyy289065406/ark-server-docker",
     "description": "此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器",
     "details": "此为 steam 版 ARK 的 docker 服务端，可用于搭建私人联机服务器",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/54.webp"
   },
   {
     "id": "55",
@@ -574,7 +629,8 @@
     "url": "https://github.com/EXP-Tools/github-pages-music-player",
     "description": "通过 GitHub Pages 搭建个人 MP3 曲库，支持歌曲搜索、同步歌词和收藏，无需部署后端。",
     "details": "通过 GitHub Pages 播放仓库里的 MP3，无需部署后端。支持按歌名、歌手和专辑搜索，以及同步歌词、封面、播放队列和浏览器本地收藏。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/55.webp"
   },
   {
     "id": "56",
@@ -584,7 +640,8 @@
     "url": "game/2048/index.html",
     "description": "通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！",
     "details": "通过键盘 ↑ ↓ ← → 移动方块，尽快得到 2048 吧！",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/56.webp"
   },
   {
     "id": "57",
@@ -594,7 +651,8 @@
     "url": "game/guess-num/index.html",
     "description": "用最快的速度猜中1-100之间的一个数字",
     "details": "用最快的速度猜中1-100之间的一个数字",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/57.webp"
   },
   {
     "id": "58",
@@ -604,7 +662,8 @@
     "url": "game/eat-what/index.html",
     "description": "这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！",
     "details": "这是一个很无聊的网站，但能解决你的人生一大困扰！选择困难户必备！",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/58.webp"
   },
   {
     "id": "59",
@@ -614,7 +673,8 @@
     "url": "game/funny-bomb/index.html",
     "description": "泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~",
     "details": "泰坦陨落，慎入！！！ 若你的设备不幸崩溃，那么我脸上的滑稽就是对你最真诚的表情~",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/59.webp"
   },
   {
     "id": "60",
@@ -624,7 +684,8 @@
     "url": "game/flappy-bird/index.html",
     "description": "通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分",
     "details": "通过恰到好处地点击鼠标，可以操控小鸟飞行且避开绿色的管道。如果小鸟碰到了障碍物，游戏就会结束。每当小鸟飞过一组管道，就会获得一分",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/60.webp"
   },
   {
     "id": "61",
@@ -634,7 +695,8 @@
     "url": "game/mine-sweep/index.html",
     "description": "一代人的回忆~ Windows经典扫雷",
     "details": "一代人的回忆~ Windows经典扫雷",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/61.webp"
   },
   {
     "id": "62",
@@ -644,7 +706,8 @@
     "url": "game/dont-touch-white/index.html",
     "description": "你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧",
     "details": "你不能让灰色方块接触到屏幕底部的同时，尽快地将它们消除。但是如果期间你触摸到白色区域，请重新开始吧",
-    "kind": "online"
+    "kind": "online",
+    "artwork": "base/img/cards/62.webp"
   },
   {
     "id": "63",
@@ -654,7 +717,8 @@
     "url": "https://github.com/EXP-Games/rich4-online-release",
     "description": "支持 Windows、Android 和浏览器跨端联机，提供经典地图、随机路线和单机存档。",
     "details": "大富翁 4 联机重制版，提供 Windows、Android 和浏览器版本，支持跨端联机、八张经典地图、八种主题随机路线和单机存档。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/63.webp"
   },
   {
     "id": "64",
@@ -664,7 +728,8 @@
     "url": "https://github.com/EXP-Games/Pokemon-Roms",
     "description": "收录口袋妖怪（宝可梦）系列的游戏 ROM，可配合模拟器使用。",
     "details": "收录口袋妖怪（宝可梦）系列的游戏 ROM，可配合模拟器使用。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/64.webp"
   },
   {
     "id": "65",
@@ -674,7 +739,8 @@
     "url": "https://github.com/EXP-Games/OldGame-Roms",
     "description": "收录童年经典老游戏的 ROM，可配合模拟器重温。",
     "details": "收录童年经典老游戏的 ROM，可配合模拟器重温。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/65.webp"
   },
   {
     "id": "66",
@@ -684,7 +750,8 @@
     "url": "https://github.com/EXP-Tools/Epassword",
     "description": "用加密 Excel 文件保存密码，支持一次性验证码（OTP）和 Chrome 自动填充。",
     "details": "面向 Windows 和 macOS 的本地密码管理器，用加密 Excel 文件保存密码和 OTP 密钥，支持 Chrome 自动填充、加密分享及导入导出。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/66.webp"
   },
   {
     "id": "67",
@@ -694,6 +761,7 @@
     "url": "https://github.com/EXP-Tools/WeChat-Markdown-Editor",
     "description": "把 Markdown 实时排版成微信公众号图文，支持自定义 CSS、图片上传和草稿自动保存。",
     "details": "用于微信公众号写作和排版，实时预览 Markdown 文档，支持自定义主题色和 CSS、图片上传、草稿自动保存，以及文件导入和导出。",
-    "kind": "repo"
+    "kind": "repo",
+    "artwork": "base/img/cards/67.webp"
   }
 ]

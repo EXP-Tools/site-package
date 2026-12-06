@@ -87,7 +87,7 @@
   function updateThemeLabel() {
     const dark = document.documentElement.dataset.theme === 'dark';
     $('#theme-toggle').setAttribute('aria-label', dark ? '切换为浅色模式' : '切换为深色模式');
-    $('meta[name="theme-color"]').content = dark ? '#131720' : '#f7f8fc';
+    $('meta[name="theme-color"]').content = dark ? '#101419' : '#edf1f4';
   }
   $('#theme-toggle').addEventListener('click', () => {
     const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
