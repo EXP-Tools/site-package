@@ -18,7 +18,7 @@ QUICK_LINKS = (
     ('64', '口袋妖怪', 'sparkles'),
     ('63', '大富翁 4 联机版', 'sparkles'),
     ('55', '在线音乐播放器', 'sparkles'),
-    ('38', 'Trojan 代理', 'box'),
+    ('38', 'Trojan VPS', 'box'),
     ('69', 'IP 归属地查询', 'radar'),
     ('70', 'HTML 编解码', 'code'),
     ('71', 'Base64 编解码', 'swap'),

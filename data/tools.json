@@ -445,18 +445,6 @@
     "artwork": "base/img/cards/18.webp"
   },
   {
-    "id": "38",
-    "name": "trojan",
-    "alias": "Github",
-    "category": "deploy",
-    "url": "https://github.com/EXP-Tools/trojan-docker",
-    "description": "用 Docker Compose 部署海伦 Trojan 代理，支持 IPv4、IPv6 和 Web 管理面板。",
-    "details": "用 Docker Compose 部署海伦 Trojan 代理，支持域名、公网 IPv4 和 IPv6。通过 Web 管理面板管理代理用户、会话和证书，并查看流量。",
-    "kind": "repo",
-    "artwork": "base/img/cards/38.webp",
-    "artwork_source": "https://github.com/EXP-Tools/trojan-docker/blob/master/nginx/login/diary.webp"
-  },
-  {
     "id": "41",
     "name": "vscode-web",
     "alias": "Github",
@@ -813,5 +801,17 @@
     "details": "在本地浏览器执行 Base64 编码和解码，支持中文、表情以及 URL 安全的 Base64 输入。",
     "kind": "online",
     "artwork": "base/img/cards/71.webp"
+  },
+  {
+    "id": "38",
+    "name": "Trojan VPS",
+    "alias": "Github",
+    "category": "deploy",
+    "url": "https://github.com/EXP-Tools/trojan-docker",
+    "description": "用 Docker Compose 部署海伦 Trojan 代理，支持 IPv4、IPv6 和 Web 管理面板。",
+    "details": "用 Docker Compose 部署海伦 Trojan 代理，支持域名、公网 IPv4 和 IPv6。通过 Web 管理面板管理代理用户、会话和证书，并查看流量。",
+    "kind": "repo",
+    "artwork": "base/img/cards/38.webp",
+    "artwork_source": "https://github.com/EXP-Tools/trojan-docker/blob/master/nginx/login/diary.webp"
   }
 ]
